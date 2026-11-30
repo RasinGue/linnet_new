@@ -1,0 +1,2698 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T23:05:07.610185+00:00",
+  "sections_ordered": [
+    {
+      "key": "hitokoto",
+      "payload_key": "hitokoto",
+      "title": "一言",
+      "icon": "✦",
+      "items": [
+        {
+          "quote": "理智不是一个统计学概念。",
+          "author": "1984",
+          "source": "1984",
+          "category": "d"
+        }
+      ],
+      "meta": {
+        "count": 1
+      }
+    },
+    {
+      "key": "weather",
+      "payload_key": "weather",
+      "title": "Weather",
+      "icon": "🌦️",
+      "items": [
+        {
+          "query": "London",
+          "label": "London, England, United Kingdom",
+          "resolved_name": "London",
+          "region": "England",
+          "country": "United Kingdom",
+          "latitude": 51.50853,
+          "longitude": -0.12574,
+          "timezone": "Europe/London",
+          "forecast_date": "2026-11-30",
+          "condition": "Moderate drizzle",
+          "weather_code": 53,
+          "temperature_c": 10.9,
+          "apparent_temperature_c": 7.6,
+          "temp_max_c": 13.1,
+          "temp_min_c": 7.9,
+          "humidity_pct": 92,
+          "wind_speed_kmh": 22.0,
+          "precipitation_probability_pct": 100,
+          "is_day": false,
+          "sunrise": "2026-11-30T07:42",
+          "sunset": "2026-11-30T15:55",
+          "source": "Open-Meteo",
+          "source_url": "https://open-meteo.com/"
+        }
+      ],
+      "meta": {
+        "count": 1,
+        "city": "London"
+      }
+    },
+    {
+      "key": "us_stocks",
+      "payload_key": "us_stocks",
+      "title": "US Stocks",
+      "icon": "📈",
+      "items": [
+        {
+          "symbol": "SANM",
+          "name": "Sanmina",
+          "sector": "Manufacturing",
+          "sector_key": "manufacturing",
+          "benchmark_etfs": [
+            "XLI",
+            "SMH"
+          ],
+          "signal": "bearish",
+          "score": 34,
+          "confidence": "low",
+          "setup_type": "risk_watch",
+          "price": 150.0,
+          "previous_close": 151.45,
+          "premarket_change_pct": -0.96,
+          "change_5d_pct": -12.06,
+          "change_20d_pct": -21.17,
+          "volume_ratio": 0.93,
+          "relative_strength_pct": -7.5,
+          "sector_trend": "negative",
+          "news_sentiment": "sparse",
+          "news_count": 0,
+          "earnings_status": "10-K",
+          "summary": "Bearish/risk setup from -1.0% vs previous close, negative sector tape.",
+          "drivers": [
+            "Move vs previous close: -1.0%.",
+            "5-day relative strength: -7.5 pts.",
+            "Recent filing/event forms: 10-K."
+          ],
+          "invalidation": [
+            "Improves if price reclaims previous close and negative headlines are not confirmed."
+          ],
+          "risk_flags": [],
+          "sources": [],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-11-25",
+              "accession_number": "0001104659-26-132051",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-17",
+              "accession_number": "0001104659-26-129042",
+              "provider": "sec"
+            },
+            {
+              "form": "10-K",
+              "filed_at": "2026-11-17",
+              "accession_number": "0000897723-26-000048",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "sparse",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/sanm",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=SANM&owner=exclude"
+        },
+        {
+          "symbol": "INTC",
+          "name": "Intel",
+          "sector": "Foundry",
+          "sector_key": "foundry",
+          "benchmark_etfs": [
+            "SMH",
+            "SOXX"
+          ],
+          "signal": "neutral",
+          "score": 35,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 58.93,
+          "previous_close": 59.2,
+          "premarket_change_pct": -0.46,
+          "change_5d_pct": -0.37,
+          "change_20d_pct": -42.98,
+          "volume_ratio": 0.81,
+          "relative_strength_pct": 8.56,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "13F-HR, 4",
+          "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -0.5%.",
+            "5-day relative strength: +8.6 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [
+            "negative headline: INTC SHAREHOLDER NOTICE: Intel Corporation Investors with Substantial Losses Have Opportunity to Lead the Intel Class Action Lawsuit - PR Newswire"
+          ],
+          "sources": [
+            {
+              "title": "Billionaire George Soros' Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRkxLU2JPUUdDZ0tsN3lRRUttaUlWcnJiQWQ5Z1pEWjktSERtWHRhaDBLVVl2cW91WWE1VDU1bmV0MzNCRVlUOHdzbXBqNElRb0Npa1Z6UkFvNThVY0xEZG1CTk5aM25SYWptekF3dkpZSGZqOG1xQnhxdC1JNFd6Y2tZQnlrWFZDOUJJZnRndVFZN2pla0FSSDlmUkJJdGZVaEtwZHdKS043VWtmdG1VbnBOUXhnYk43dWZpY2dqMzBDQ2c3NzhIbWtVQ3RrUlZnNGhzZWRkNA?oc=5",
+              "domain": "https://247wallst.com",
+              "published_at": "2026-11-30T21:44:00+00:00",
+              "provider": "google_news_rss",
+              "source": "24/7 Wall St."
+            },
+            {
+              "title": "Google Reportedly Picks Intel’s EMIB-T Packaging for Its 9th-Gen TPU. Good News for Intel’s Foundry - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTFF3bURQTWtVMkYzTmhKMk9RR0VIQ29MeDNrdTJPdGNPMkEzYjU0a3Mwb3F3c3NZVHc2eUtHOHNYRktmME90aTFrdDVManBFNXR5X3hRTVdDZTVYLWVSMHRSdW8zckhvQXRlNTB6UTNQZ05LNlRBaDZNN0RmYS04M1JmMGlnUjVMMk5xU2ZuYmRfal9RVXJfWEZKTQ?oc=5",
+              "domain": "https://finance.yahoo.com",
+              "published_at": "2026-11-30T11:07:55+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "INTC SHAREHOLDER NOTICE: Intel Corporation Investors with Substantial Losses Have Opportunity to Lead the Intel Class Action Lawsuit - PR Newswire",
+              "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdVF5SEdMNk40WnJveVVoTWFNQUNUcGZiN1B0RnUtTWFVR253WXg5SE9DeDRoNF84U05kVkxMMkUzbU55X29Xb21ZelJ3RHlnTVB5M25aSmxpYUxteWhOWkV3U013QW9fcG5xQU5yejgwMDVHNlllTDRkVWVCZTM0aFJDU1JQc2tBSmR1ZUxpa0hTajZ2SUZtRjhydHV6clFzRWUzc2tGa2FhX1VqdkwtaHBnNDNvWFhXR3A3Y2FSU2E1b1VMRThTMGRkNEpqd25rTkdsSUhTQjR6RVVrcU5QTk5KWEwtbGhSVXBKZHZpbkR6V1ZoajZveHJLZ1FYZ2wzNXpIdFlhUXIzVXBhZEhlaW0xR1hxQQ?oc=5",
+              "domain": "https://www.prnewswire.com",
+              "published_at": "2026-11-30T16:53:00+00:00",
+              "provider": "google_news_rss",
+              "source": "PR Newswire"
+            }
+          ],
+          "filings": [
+            {
+              "form": "13F-HR",
+              "filed_at": "2026-11-16",
+              "accession_number": "0000050863-26-000197",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-04",
+              "accession_number": "0000050863-26-000195",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-02",
+              "accession_number": "0000050863-26-000194",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/intc",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=INTC&owner=exclude"
+        },
+        {
+          "symbol": "IREN",
+          "name": "IREN Ltd",
+          "sector": "Compute Mining",
+          "sector_key": "compute_mining",
+          "benchmark_etfs": [
+            "WGMI",
+            "BTC-USD"
+          ],
+          "signal": "neutral",
+          "score": 36,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 14.96,
+          "previous_close": 14.89,
+          "premarket_change_pct": 0.47,
+          "change_5d_pct": -15.68,
+          "change_20d_pct": -55.44,
+          "volume_ratio": 0.99,
+          "relative_strength_pct": -0.84,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "SCHEDULE 13G",
+          "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: +0.5%.",
+            "5-day relative strength: -0.8 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "IREN Stock Is Surging Today After a Steep AI Infrastructure Selloff - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDNsMUc5Zm53TzZLVnVvSVd3Y3F6VU5EbWplb2hoVjF6djZaTkpwaDltSzFPcXNaWkJzV3Y4VVZjYVhjSXRyVEd4SUJkdWYySlhQWU9vaUloNkd2cUZEQ2ZZb0lXaDhVRGpFVnVlR1liZWc4bzRiN2M5QVlYeU1vWlJtTkM5Z1pUMnlvVmROTWppenpTd19OUVN3eTlzVmFNS3lObEo3SFVpSWtuVFBSQ3lpS21pLVdHR0ZMTw?oc=5",
+              "domain": "https://www.benzinga.com",
+              "published_at": "2026-11-30T20:13:56+00:00",
+              "provider": "google_news_rss",
+              "source": "Benzinga"
+            },
+            {
+              "title": "Why is IREN stock surging today? - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYW9iNm9vSVlYMVNPNi1Tck50NU0xMDVCei12RENSWnZOcDdrc0tOcHZrVUxjeFhyYTR2REpqY0tYMWJvS3B3VWQtamhmRzFCOTg2ZkpUM2RDY3kwYmE1NkdnemV6VE1NblBNVFhIS0FybVZFOUxXUURfOWFNYi1pdVBoM2RlNFl5aTZpTUtwU0o2T2xVQVN2Tg?oc=5",
+              "domain": "https://www.investing.com",
+              "published_at": "2026-11-30T15:07:46+00:00",
+              "provider": "google_news_rss",
+              "source": "Investing.com"
+            },
+            {
+              "title": "Trending Industry Today: IREN Ltd Leads Gains In Crypto Mining Stocks - Moomoo",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNkEtVmNoS3ZxSzhYR3pyTGRwOUxpMWhMVzN1dF91a2pZUmd2eHhUd0FLMkowQVhxa2hhbFNMSExPZmpCYllLbGYtVnJWQnRXb2lBR0dSbnp5eXAwcHBBQlZNVVVqTTdza1NTS3cteFZicDdDSGpjamxlS3o3SG9BZVQwWUpOdnR4ZU5Xc3BCNkpTU3EweDB6bGFrNVZ4ODlXUFRYUWtBbWM?oc=5",
+              "domain": "https://www.moomoo.com",
+              "published_at": "2026-11-30T15:25:13+00:00",
+              "provider": "google_news_rss",
+              "source": "Moomoo"
+            }
+          ],
+          "filings": [
+            {
+              "form": "SCHEDULE 13G",
+              "filed_at": "2026-11-19",
+              "accession_number": "0001104659-26-130230",
+              "provider": "sec"
+            },
+            {
+              "form": "SCHEDULE 13G",
+              "filed_at": "2026-11-18",
+              "accession_number": "0001595888-26-000170",
+              "provider": "sec"
+            },
+            {
+              "form": "SCHEDULE 13G",
+              "filed_at": "2026-11-16",
+              "accession_number": "0001446580-26-000110",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/iren",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=IREN&owner=exclude"
+        },
+        {
+          "symbol": "CRDO",
+          "name": "Credo Technology",
+          "sector": "Networking Equipment",
+          "sector_key": "networking_equipment",
+          "benchmark_etfs": [
+            "IGN",
+            "XLK"
+          ],
+          "signal": "neutral",
+          "score": 37,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 120.34,
+          "previous_close": 120.43,
+          "premarket_change_pct": -0.07,
+          "change_5d_pct": -13.13,
+          "change_20d_pct": -38.51,
+          "volume_ratio": 0.99,
+          "relative_strength_pct": -8.24,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "4",
+          "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -0.1%.",
+            "5-day relative strength: -8.2 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "What Makes Credo Technology Group Holding Ltd (CRDO) an AI Beneficiary - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVVSd3NkUndZdV90SGRIYnREM3FoYkxyZEFnaW9HVjFPcUFOaVdBTGQ1dFc3ZXpPMk5OU0VvR2NMd3J4U3EtanMzUGdvUWdEX0xqb0dtUm1yb1ZtWnZlUTQ1RkZzb3NKM1dwN0NtaGJQYmZaVTBwN2txV0w5V3MyUXNLd3o5WFJ1aTgtMmFxajZYRzFwdGNmVVZQT0ZRcGlFblE?oc=5",
+              "domain": "https://finance.yahoo.com",
+              "published_at": "2026-11-30T18:12:26+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Credo Technology heads into Q2 earnings with strong estimates but valuation concerns (CRDO:NASDAQ) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObWJwSVVFbDNXR1hsTXdwMnByXzhlaW5pVmR1ZnNzSlJWUE9jU3dNcWtkQktDS3FOMW1TNVQ2MGNHR3MxSjFBTTFCS0hCV0RocG9Wam5nbEU2Z3R4ZzdocVF4Q1NWRl9KNG91ZGVOUE1LSHJ6OWJPeU5sejlzc25kaU8zZ0MzZw?oc=5",
+              "domain": "https://seekingalpha.com",
+              "published_at": "2026-11-30T17:20:43+00:00",
+              "provider": "google_news_rss",
+              "source": "Seeking Alpha"
+            },
+            {
+              "title": "Credo Tech Stock Rises Ahead Of Earnings - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWJFTzEyM3Z0RUNkN1p6aWpGbFV6dHZBalg2Sm9RcWNaY0NROTI0bHhERnRQTVNlZXF6MUdETFZTLTJGRGV6OWNUWUNzSHBsSDlHam8xSDM2d1pXVVNBVGZKY1lFZHVpLXlUYUtGZFNBamM0UEtBWEwxQ0hOODdUYWkzMDh6ZDlLV3dReXQ5aVdQaEdVRUdBTQ?oc=5",
+              "domain": "https://www.benzinga.com",
+              "published_at": "2026-11-30T13:15:08+00:00",
+              "provider": "google_news_rss",
+              "source": "Benzinga"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-11-23",
+              "accession_number": "0001628280-26-075508",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-10-29",
+              "accession_number": "0001628280-26-068203",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-10-22",
+              "accession_number": "0001628280-26-066888",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/crdo",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=CRDO&owner=exclude"
+        },
+        {
+          "symbol": "CIEN",
+          "name": "Ciena",
+          "sector": "Networking Equipment",
+          "sector_key": "networking_equipment",
+          "benchmark_etfs": [
+            "IGN",
+            "XLK"
+          ],
+          "signal": "neutral",
+          "score": 38,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 277.94,
+          "previous_close": 276.25,
+          "premarket_change_pct": 0.61,
+          "change_5d_pct": -8.92,
+          "change_20d_pct": -33.15,
+          "volume_ratio": 0.91,
+          "relative_strength_pct": -4.02,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "4",
+          "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: +0.6%.",
+            "5-day relative strength: -4.0 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Ciena Corporation (CIEN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNcDFRd2JjNl9iX0ZmR3BXaTFIeFBRazNXNURDeWRBZ01UWHJyNEVnSHBlUlQ3Y2hBS3hKLUdwUXlyc25hOExkM2RDX2RhdGpPYkE?oc=5",
+              "domain": "https://ca.finance.yahoo.com",
+              "published_at": "2026-11-30T08:45:02+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo! Finance Canada"
+            },
+            {
+              "title": "Ciena stock price target maintained at $550 by BofA ahead of Q4 results - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS2EzbUItRFZMNk91UHV6VlNUamlPY1dhWVQxcDdtYlUwb0s5Ni1pWUEtY3lFTms4cFo5Q2NVem8wSVg5RV9EVW1RZ2pmN2lscDdYcFExemNXZ1ZVNlVmMDRfZ1FtS3VfQzVGX1VkMWNval90RFRvRnhFcEZqb2xyUF9zcnVMQ3AzLWtxMllNQUlxczdEbGFXSm00aTBCQmEzdWFFSXhSY3F2ei1RNUd4YWJqYkNLR2tkc0dJa095VnBsWWpWODNkV2pR?oc=5",
+              "domain": "https://www.investing.com",
+              "published_at": "2026-11-30T10:58:32+00:00",
+              "provider": "google_news_rss",
+              "source": "Investing.com"
+            },
+            {
+              "title": "NextNav, Keel Infrastructure, Coherent, Everpure, and Ciena stocks trade up, what you need to know - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORDB1T0pzVzFFNks4OG9HMWZuRmlHRF9Td1hqN1lpYk5UUnFPRG1SMEplV2k5YlNBNHRabVVxR1BTa05zTFNMZ3pVblJub2M4ZWE3YUh0Y2l1bERST1RoRzBDbUNPdHpyQmk4eW4zTmNwR1JaUDk3RmlON3R2c0ZnNFNXVmZabzdzYlNFUS1BTWtiQkFDZTViQ0JIdWtPY1JxbEVBRUNBZFJ3NHpJSlZSRlhMZWNYM3lkNzlTeHVoWWViT0p1ZHRpWC1iUXNfTVNKYlBDZkdWc1Q1MHhHU3d0OWhtdUZLaFZJV2c?oc=5",
+              "domain": "https://www.tradingview.com",
+              "published_at": "2026-11-30T16:00:42+00:00",
+              "provider": "google_news_rss",
+              "source": "TradingView"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-11-19",
+              "accession_number": "0002080157-26-000020",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-17",
+              "accession_number": "0001444157-26-000031",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-17",
+              "accession_number": "0001032553-26-000050",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/cien",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=CIEN&owner=exclude"
+        },
+        {
+          "symbol": "TSM",
+          "name": "Taiwan Semiconductor",
+          "sector": "Foundry",
+          "sector_key": "foundry",
+          "benchmark_etfs": [
+            "SMH",
+            "SOXX"
+          ],
+          "signal": "neutral",
+          "score": 38,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 366.71,
+          "previous_close": 365.01,
+          "premarket_change_pct": 0.47,
+          "change_5d_pct": -5.59,
+          "change_20d_pct": -22.11,
+          "volume_ratio": 1.23,
+          "relative_strength_pct": 3.33,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "4, 6-K",
+          "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: +0.5%.",
+            "5-day relative strength: +3.3 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM) stock price, news, quote and history - Yahoo Finance UK",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMR2h0akNRSnVrM0YzN2FUMXNJZ1dSWHFoOUFDOU15MFh4MG04VEVCU3B4aFNRQ1pzTnozb2dJM3JvOHpXREFGYndMRno2QXY0?oc=5",
+              "domain": "https://uk.finance.yahoo.com",
+              "published_at": "2026-11-30T17:50:37+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance UK"
+            },
+            {
+              "title": "Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUk3aWxrRUsxMm9rZGZCV0dUeWFHaFFqOGZINmUxVWowNkluNk90a0pJSk9XSkVudDdJTVVjVGNPeWQ5RU90enF6MUJvQ0tEdmg3UUdPWV9MdmQxaFozTjAwbUV5a1FpS1VqSGJOU2NxTDNHOHdCMXQ4WWVGLUdkbGJUbjFKTFhsMWw3aG0teUZnalFnd1d5M2xpVlFxYm10SURKelhlcHZhNm13WWcwSEdudmM?oc=5",
+              "domain": "https://finance.yahoo.com",
+              "published_at": "2026-11-30T22:40:53+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Why TSMC Stock Is Climbing Today Ahead of Trump’s Arizona Plant Visit? - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVJRQVlVLVQ1a3BtR05ETk1hVWpfMlc5U0x4Y2l1QmRzYy1xMW9McjV6c2ZJZnVCMHRxS1ZNQWlIUmZabGVicGt4VmtWYWViVHZITjRmS1hnWllBQkhNMWJJek5GNXlJMHJ3Ym9HWTVobVFwSHVNQUhTeW9BQ0NZRXR5RzFxUWF4aDB5dnk3RThmY3l4a0xub0tjZjkwRjAzSXRuaWRiUE9Pc1Y2VV9vMzNkcXRqTW1GREl4NXd3?oc=5",
+              "domain": "https://www.benzinga.com",
+              "published_at": "2026-11-30T13:26:30+00:00",
+              "provider": "google_news_rss",
+              "source": "Benzinga"
+            }
+          ],
+          "filings": [
+            {
+              "form": "6-K",
+              "filed_at": "2026-11-25",
+              "accession_number": "0001046179-26-000807",
+              "provider": "sec"
+            },
+            {
+              "form": "6-K",
+              "filed_at": "2026-11-25",
+              "accession_number": "0001046179-26-000805",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-20",
+              "accession_number": "0002114032-26-000002",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/tsm",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=TSM&owner=exclude"
+        },
+        {
+          "symbol": "VRT",
+          "name": "Vertiv Holdings",
+          "sector": "Servers and Thermal Management",
+          "sector_key": "servers_thermal",
+          "benchmark_etfs": [
+            "SMH",
+            "XLK"
+          ],
+          "signal": "neutral",
+          "score": 38,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 187.65,
+          "previous_close": 187.53,
+          "premarket_change_pct": 0.06,
+          "change_5d_pct": -10.85,
+          "change_20d_pct": -28.64,
+          "volume_ratio": 0.84,
+          "relative_strength_pct": -4.37,
+          "sector_trend": "negative",
+          "news_sentiment": "positive",
+          "news_count": 3,
+          "earnings_status": "10-Q, 8-K",
+          "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: +0.1%.",
+            "5-day relative strength: -4.4 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Vertiv Holdings Co (VRT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LT1pWN19FaU1Ec3psd2ZLLW5VTkpOQktrZWZ1ekt5Mzk3aFRuQ2stUE00LXlyRlNvZnFXdXlxVU1DQ0lrX1Y2NENMUVRQamVE?oc=5",
+              "domain": "https://ca.finance.yahoo.com",
+              "published_at": "2026-11-30T21:00:09+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo! Finance Canada"
+            },
+            {
+              "title": "Vertiv Holdings Co (VRT) stock price, news, quote and history - Yahoo Finance Australia",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQcXdFSmhEN1hFSUtDZ0hkSUVXc0llSVFMOEJEajc0aDl2UWM5bDlUNXpUS1VBZmVOUDZMa1MwZjJndlhXcmpuQmx0TkNzMmkz?oc=5",
+              "domain": "https://au.finance.yahoo.com",
+              "published_at": "2026-11-30T21:00:08+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance Australia"
+            },
+            {
+              "title": "Vertiv (NYSE:VRT) Stock Price Up 4.9% - What's Next? - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWtqRzZYQ1hXZ043Y2ZNUVNOamphTEtzb1d6WEdiWDRETi1KRGlZRXp6dWY5b0VlTWdqbEhnLXZWbG1BaDlhT2tRdlFvX01ObU5ISmdCLUg5RWQtdGo1eEpydTVWclR1M3oyWHZOOFJmYjdiTDhWQy1UdVZFMncybWk2YkhlSW16MTJYaE10dExCZnE4MlRaYTdmMnV0c3pNY3lGbHNrYw?oc=5",
+              "domain": "https://www.marketbeat.com",
+              "published_at": "2026-11-30T22:24:03+00:00",
+              "provider": "google_news_rss",
+              "source": "MarketBeat"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-11-17",
+              "accession_number": "0001628280-26-074512",
+              "provider": "sec"
+            },
+            {
+              "form": "8-K",
+              "filed_at": "2026-11-13",
+              "accession_number": "0001628280-26-073564",
+              "provider": "sec"
+            },
+            {
+              "form": "10-Q",
+              "filed_at": "2026-10-28",
+              "accession_number": "0001628280-26-067893",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/vrt",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=VRT&owner=exclude"
+        },
+        {
+          "symbol": "HUT",
+          "name": "Hut 8",
+          "sector": "Compute Mining",
+          "sector_key": "compute_mining",
+          "benchmark_etfs": [
+            "WGMI",
+            "BTC-USD"
+          ],
+          "signal": "neutral",
+          "score": 39,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 56.52,
+          "previous_close": 56.35,
+          "premarket_change_pct": 0.3,
+          "change_5d_pct": -14.62,
+          "change_20d_pct": -29.7,
+          "volume_ratio": 0.94,
+          "relative_strength_pct": 0.22,
+          "sector_trend": "negative",
+          "news_sentiment": "positive",
+          "news_count": 3,
+          "earnings_status": "8-K",
+          "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: +0.3%.",
+            "5-day relative strength: +0.2 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Summary Notice of Pendency and Proposed Settlement of Stockholder Derivative Matters - Morningstar",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVDd3U3BCc2lNV0VWcE1RTlctZmJjSy1tNE5KcW5MTWNVZWIzVTgxNDAwUVFJWnM3RXJzb19DYzRFWjdxbnh4ODR0eDRyajVFcjM3VmJmVjIyNlNneEhfU2Q0eXBGRzBDMk90bUtoSUxrdzlqTUhTcG1xbmRVQzd4TGt1MU42MUJweVNzUzdETS10ZUhJbm1CTlBnREdfRmtEbG9wZ1p4bmZxNjEtTzFhU1UtVzFoWVhhYTdJajRpRGgxSEhveHlnNWpPMFZwZGo5N1ZxbjJnSVNwS2piRnc?oc=5",
+              "domain": "https://www.morningstar.com",
+              "published_at": "2026-11-30T21:30:00+00:00",
+              "provider": "google_news_rss",
+              "source": "Morningstar"
+            },
+            {
+              "title": "HUT climbs as buyers dominate intraday trading - Traders Union",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOWdCcDljZHFNcDB1RG5iVXVtdU5ISkRLTzZteExjRjNGSGxaQnAwc1hNNzR1UnZMMFZieEhUMGxyM3hodVItdjF2SGJDNHZ4cmlxSTVaSkQ4SzgybGdRakdQMEdhREVGcXlOeDltbElHUGU5RnVYRUg5Y0QtUlRRQktn?oc=5",
+              "domain": "https://tradersunion.com",
+              "published_at": "2026-11-30T17:02:37+00:00",
+              "provider": "google_news_rss",
+              "source": "Traders Union"
+            },
+            {
+              "title": "Hut 8 (NASDAQ:HUT) Stock Picked Up by Analysts at Compass Point - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjdwdkljR2ZlandtRUZuLWNqZVpuWEJfa21wTnkycnFGc2FlVlFSTmthUFBMdlEzQmpGYTIwRjYzUmY4ZVlYM0ZZc0lSMXN0eHJtQVU0Y085aTBVYnB5b2RkVDVrZGFQbmdJbmRWaU9MRTZCTDlkSWlGeS1jV0VoeHJNOUtIT1puNnJjQlZEV1JGa2FfLTQ2MER2S080OVFLV2hLMnJDMWNuZWVvNTZscDhqMTM4aHU0MnVhZWpQLVo?oc=5",
+              "domain": "https://www.marketbeat.com",
+              "published_at": "2026-11-30T14:11:57+00:00",
+              "provider": "google_news_rss",
+              "source": "MarketBeat"
+            }
+          ],
+          "filings": [
+            {
+              "form": "8-K",
+              "filed_at": "2026-11-30",
+              "accession_number": "0001104659-26-132818",
+              "provider": "sec"
+            },
+            {
+              "form": "SCHEDULE 13G/A",
+              "filed_at": "2026-11-16",
+              "accession_number": "0000919574-26-008120",
+              "provider": "sec"
+            },
+            {
+              "form": "SCHEDULE 13D/A",
+              "filed_at": "2026-11-13",
+              "accession_number": "0001104659-26-127278",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/hut",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=HUT&owner=exclude"
+        },
+        {
+          "symbol": "APH",
+          "name": "Amphenol",
+          "sector": "Networking Equipment",
+          "sector_key": "networking_equipment",
+          "benchmark_etfs": [
+            "IGN",
+            "XLK"
+          ],
+          "signal": "neutral",
+          "score": 40,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 77.85,
+          "previous_close": 79.25,
+          "premarket_change_pct": -1.76,
+          "change_5d_pct": -4.26,
+          "change_20d_pct": -9.73,
+          "volume_ratio": 0.99,
+          "relative_strength_pct": 0.64,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "144, 4",
+          "summary": "Watchlist item from -1.8% vs previous close, negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -1.8%.",
+            "5-day relative strength: +0.6 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "A $35 Million Amphenol Stock Sale Just Hit the SEC on Black Friday - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXNiUWdlVmVZXzJTck94ZnBJeVhFa3l0Mk1DQjl1eFgyRU5qWExkLTdKYTVhQlpNdXFJSUMzWTJ2TVhYd3VYclYxejNUQzJwdnI3eVZsSHJZZU1nSU1rOUNfd3RUN1FNVktnaXRwM1lhTExsaEsxMndRczVwaXhQNmFtMGJDUFRKVlhHX3ZXeDctOVFvVjcxNHBSZw?oc=5",
+              "domain": "https://finance.yahoo.com",
+              "published_at": "2026-11-30T17:42:14+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "A $35 Million Amphenol Stock Sale Just Hit the SEC on Black Friday - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWFvTG9EWTQtUXROUVE1bjZyZkFFdHJMQUd3SzR6bzFtREJQVkJmRGJhaUxGUExsUEl2S2xValJIbzIwOFJITDVId2FoYXZTSWYxdEhCYnhENjlWOUg5akZpN2V2c0g0VzhqZ1lUc216cE5KSjZYaWNBYXRETVJzMWhGOWlLYlVXUE41MzcwWFAtZE1QaE9tS0hEY2Fia2RwZGpzZFVNYUhDTHRtM1E?oc=5",
+              "domain": "https://247wallst.com",
+              "published_at": "2026-11-30T17:42:00+00:00",
+              "provider": "google_news_rss",
+              "source": "24/7 Wall St."
+            },
+            {
+              "title": "After selling $35M in stock, Amphenol (APH) officer Luc Walter proposes another sale. - Stock Titan",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVHRXOFpWOFBhVFhFa3cyaEdTeXFYRDFDT0YtQjdQMmhJOVk2aFcwNjd4bjJ4T1ZXN2tLcEsyZnl1TU9hV0hxY0RVR2h1c2VsMWxwM3hBUDJGTGZwekkxQ0RwTXFkTWtWZFA0N3Ztb3FHYmJaRXZwR1h5cFRtcm9TQVNldFMtZmh2N0V0cnBrbkhDYjNvQ1M4?oc=5",
+              "domain": "https://www.stocktitan.net",
+              "published_at": "2026-11-30T21:12:03+00:00",
+              "provider": "google_news_rss",
+              "source": "Stock Titan"
+            }
+          ],
+          "filings": [
+            {
+              "form": "144",
+              "filed_at": "2026-11-30",
+              "accession_number": "0001950047-26-011606",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-30",
+              "accession_number": "0001104659-26-132798",
+              "provider": "sec"
+            },
+            {
+              "form": "144",
+              "filed_at": "2026-11-27",
+              "accession_number": "0001950047-26-011585",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/aph",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=APH&owner=exclude"
+        },
+        {
+          "symbol": "WULF",
+          "name": "TeraWulf",
+          "sector": "Compute Mining",
+          "sector_key": "compute_mining",
+          "benchmark_etfs": [
+            "WGMI",
+            "BTC-USD"
+          ],
+          "signal": "neutral",
+          "score": 40,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 11.88,
+          "previous_close": 11.91,
+          "premarket_change_pct": -0.25,
+          "change_5d_pct": -16.42,
+          "change_20d_pct": -25.26,
+          "volume_ratio": 0.88,
+          "relative_strength_pct": -1.58,
+          "sector_trend": "negative",
+          "news_sentiment": "positive",
+          "news_count": 3,
+          "earnings_status": "SCHEDULE 13G, SCHEDULE 13G/A",
+          "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -0.2%.",
+            "5-day relative strength: -1.6 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "TeraWulf Jumps 10% as AI Data Center Stocks Extend Rebound; Cipher Digital Rallies 9%, Applied Digital Climbs 6% - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMHFWRzZjMXhxNFZKeVUweDNib0RmQ0hiWFYxdHN2cGlpdGxEX3QyanQxeVJtX0ZyM0s4MVdXMTBXVUh3U2FvajZUREFzeUtDVG9RbWJNNmlWY2dsNEs0VnBlWUgxYS1aWHlmd1hfa1p2SGI0cndMWW5MUERnUjlHbUZOZFpCRjk5SmRUY1Ztd2Q0LWM1YVBPMFh4SlpycXMzcGtYcFRkN1RQNXZQVGR0ZC1ELWhMZkQ5TGtXdUdxX0gtaDQzWUFVZTJxRFZtdG1NUnlMNlIxOUpDSjZXRElWRG1MQVJ3UQ?oc=5",
+              "domain": "https://247wallst.com",
+              "published_at": "2026-11-30T19:02:00+00:00",
+              "provider": "google_news_rss",
+              "source": "24/7 Wall St."
+            },
+            {
+              "title": "TeraWulf (NASDAQ:WULF) Stock Price Up 10.4% - Still a Buy? - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSlZmZ1FOM2xMbVdrTW1ZNlRpSENkR0VHVmlobU5PRDNvMVJLVnpQODIybC03WGs5UEV0ODJ1S3h0MUNEV2JfenhLNjFxaE5ZSUkybUpFX3JfRXk2UUNGaktUNjRwOWoyU0FxY21DZnEyYzJ1V0VkX09kWDN3ci1wMmtQOEdERUpkSjZKc1N3aEVSZWpxUURmdzhaTGxyZlg0UTZkVzlCdjJTeXNrVE9ISw?oc=5",
+              "domain": "https://www.marketbeat.com",
+              "published_at": "2026-11-30T18:29:04+00:00",
+              "provider": "google_news_rss",
+              "source": "MarketBeat"
+            },
+            {
+              "title": "Weekly Recap: Anthropic deal and pending Muskie site expansion - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVzV2Tl9IY0pQejF0Qk1Jb2toWnNkTW1mNDgtaDNvWUw1d09hT3FxZHQ2LTc0b2tQazdpbzNBRzB6dFRDU1NtU0N2bmYxWHRVTFY1aHpNZGFHU1dCcEhCc2d6UWFhcEFFZlFJRDJBQ2FUbTNUQkhwVmRUYmNtd3RhcU90aU9VLVRTcUFRMTFQVEJyY2N2SHM0YThLZW9nZEhOY3NTT29zRlpfTTd5cld2elJBWkxXajFxWnN6VnJWd3E?oc=5",
+              "domain": "https://www.tradingview.com",
+              "published_at": "2026-11-30T11:00:00+00:00",
+              "provider": "google_news_rss",
+              "source": "TradingView"
+            }
+          ],
+          "filings": [
+            {
+              "form": "SCHEDULE 13G",
+              "filed_at": "2026-11-27",
+              "accession_number": "0001595888-26-000172",
+              "provider": "sec"
+            },
+            {
+              "form": "SCHEDULE 13G/A",
+              "filed_at": "2026-11-16",
+              "accession_number": "0000919574-26-008119",
+              "provider": "sec"
+            },
+            {
+              "form": "SCHEDULE 13G/A",
+              "filed_at": "2026-11-16",
+              "accession_number": "0001104659-26-128302",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/wulf",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=WULF&owner=exclude"
+        },
+        {
+          "symbol": "SLDP",
+          "name": "Solid Power",
+          "sector": "Battery and Energy Storage",
+          "sector_key": "battery_storage",
+          "benchmark_etfs": [
+            "ICLN",
+            "XLU"
+          ],
+          "signal": "neutral",
+          "score": 40,
+          "confidence": "low",
+          "setup_type": "baseline_watch",
+          "price": 1.48,
+          "previous_close": 1.47,
+          "premarket_change_pct": 0.63,
+          "change_5d_pct": -9.09,
+          "change_20d_pct": -31.71,
+          "volume_ratio": 0.98,
+          "relative_strength_pct": -7.39,
+          "sector_trend": "negative",
+          "news_sentiment": "sparse",
+          "news_count": 0,
+          "earnings_status": "10-Q, 8-K",
+          "summary": "Watchlist item from negative sector tape.",
+          "drivers": [
+            "Move vs previous close: +0.6%.",
+            "5-day relative strength: -7.4 pts.",
+            "Recent filing/event forms: 10-Q, 8-K."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [],
+          "filings": [
+            {
+              "form": "10-Q",
+              "filed_at": "2026-11-04",
+              "accession_number": "0001104659-26-122310",
+              "provider": "sec"
+            },
+            {
+              "form": "8-K",
+              "filed_at": "2026-11-03",
+              "accession_number": "0001104659-26-122107",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-10-01",
+              "accession_number": "0001844862-26-000026",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "sparse",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/sldp",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=SLDP&owner=exclude"
+        },
+        {
+          "symbol": "CIFR",
+          "name": "Cipher Mining",
+          "sector": "Compute Mining",
+          "sector_key": "compute_mining",
+          "benchmark_etfs": [
+            "WGMI",
+            "BTC-USD"
+          ],
+          "signal": "neutral",
+          "score": 41,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 6.35,
+          "previous_close": 6.32,
+          "premarket_change_pct": 0.47,
+          "change_5d_pct": -16.13,
+          "change_20d_pct": -37.88,
+          "volume_ratio": 0.83,
+          "relative_strength_pct": -1.29,
+          "sector_trend": "negative",
+          "news_sentiment": "positive",
+          "news_count": 3,
+          "earnings_status": "4, SCHEDULE 13G/A",
+          "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: +0.5%.",
+            "5-day relative strength: -1.3 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Rosenblatt reiterates Cipher Mining stock Buy rating ahead of AI event - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTjl6NUhNN1VzZlRZaFdXV0FkOFRGeWhQb1ZzSl83bDdSUzgzWWpHb2pOTVRkRlljcDhvMWkzWmdTaEZtSUxUaHVqek4zVUdHUDV1WW81UDNzN05uYjdvR3pKcTdPaFpmWGN5d2lXaUphcEItRUp2Mkk2RkswWkdPczJzV05UdGg2OEFPT29JM2hmRlByTGxldVRSbDZjLXQyVE9ZcFY4azZZSXJhYldsZml1S3A3d085RHhEVUVnTzJQX2tyaDdVWFZn?oc=5",
+              "domain": "https://www.investing.com",
+              "published_at": "2026-11-30T12:56:25+00:00",
+              "provider": "google_news_rss",
+              "source": "Investing.com"
+            },
+            {
+              "title": "Cipher Mining (NASDAQ:CIFR) Shares Climb 8.5% - What's Next? - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSkdyVjFiMTNscmRUbUxCS0d3SmtTREswZTQxb3VQeExjbG1CbGFfTnQ5ekNydXZPWHBTMkpEQzVvUnI1TUhzVzNUaDBDMjdHTGE5aXdGZVBHc25hR2hNbGZMR0xsbVItaDZLQXJKb3A4QTBuUmtnb2tFV0swUWx6SzBTX0lLNTNGZ2FLQkZyckhEWFFyQllxdXl1dTgtSm84MURBUlIzR2dHek56Q2Rqa0ln?oc=5",
+              "domain": "https://www.marketbeat.com",
+              "published_at": "2026-11-30T17:04:43+00:00",
+              "provider": "google_news_rss",
+              "source": "MarketBeat"
+            },
+            {
+              "title": "Cipher Mining's (CIFR) Buy Rating Reiterated at Rosenblatt Securities - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkpUUHdaOVp6S3NkalVfTG5Td19CWjFqQ1ZSdnBFWUhfc0ZscXJLSWhPY3RMSmJRVmcyUzd4clRyY3FQNG9TeDNqdjhhaDN0S2EwandUX3ZvZzZLWDl6NXZwem5GakhaaVlFMGpoRVM4UTVqT1AyY1d4N2M3Zms0elZFY0VEQVUtWmNjeVN3VTljdzFPVnVxaVU0aWdDdHRvQ2pCV1ZwcVIyaDQ4ak5lbHJNVWtZdGJrSHFpUXJORlFnTGllWkE0?oc=5",
+              "domain": "https://www.marketbeat.com",
+              "published_at": "2026-11-30T13:09:41+00:00",
+              "provider": "google_news_rss",
+              "source": "MarketBeat"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-11-18",
+              "accession_number": "0001887623-26-000023",
+              "provider": "sec"
+            },
+            {
+              "form": "SCHEDULE 13G/A",
+              "filed_at": "2026-11-13",
+              "accession_number": "0000895421-26-000346",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-04",
+              "accession_number": "0001123292-26-001460",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/cifr",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=CIFR&owner=exclude"
+        }
+      ],
+      "meta": {
+        "count": 12,
+        "market_date": "2026-11-30",
+        "market_status": "premarket",
+        "skip_reason": "",
+        "provider_coverage": {
+          "quotes": {
+            "provider": "yahoo",
+            "order": [
+              "yahoo",
+              "nasdaq"
+            ],
+            "providers": {
+              "nasdaq": 24
+            },
+            "ok": 24,
+            "total": 24
+          },
+          "news": {
+            "provider": "gdelt",
+            "order": [
+              "gdelt",
+              "google_news_rss"
+            ],
+            "providers": {
+              "google_news_rss": 21,
+              "gdelt": 1
+            },
+            "ok": 22,
+            "total": 24
+          },
+          "filings": {
+            "provider": "sec",
+            "order": [
+              "sec",
+              "sec_company_page"
+            ],
+            "providers": {
+              "sec": 24
+            },
+            "ok": 24,
+            "fallback_ok": 24,
+            "total": 24,
+            "requires_env": "SEC_USER_AGENT or LINNET_SEC_USER_AGENT"
+          }
+        },
+        "invalid_symbols": [],
+        "sector_overview": [
+          {
+            "sector_key": "foundry",
+            "sector": "Foundry",
+            "signal": "neutral",
+            "avg_score": 36,
+            "avg_change_5d_pct": -2.98,
+            "avg_relative_strength_pct": 5.95,
+            "sector_trend": "negative",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 2
+            },
+            "top_symbol": "INTC",
+            "top_signal": "neutral",
+            "top_score": 35,
+            "stock_count": 2
+          },
+          {
+            "sector_key": "compute_mining",
+            "sector": "Compute Mining",
+            "signal": "neutral",
+            "avg_score": 39,
+            "avg_change_5d_pct": -15.71,
+            "avg_relative_strength_pct": -0.87,
+            "sector_trend": "negative",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 4
+            },
+            "top_symbol": "IREN",
+            "top_signal": "neutral",
+            "top_score": 36,
+            "stock_count": 4
+          },
+          {
+            "sector_key": "manufacturing",
+            "sector": "Manufacturing",
+            "signal": "neutral",
+            "avg_score": 40,
+            "avg_change_5d_pct": -13.21,
+            "avg_relative_strength_pct": -8.65,
+            "sector_trend": "negative",
+            "counts": {
+              "bullish": 0,
+              "bearish": 1,
+              "neutral": 3
+            },
+            "top_symbol": "SANM",
+            "top_signal": "bearish",
+            "top_score": 34,
+            "stock_count": 4
+          },
+          {
+            "sector_key": "networking_equipment",
+            "sector": "Networking Equipment",
+            "signal": "neutral",
+            "avg_score": 40,
+            "avg_change_5d_pct": -10.44,
+            "avg_relative_strength_pct": -5.54,
+            "sector_trend": "negative",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 4
+            },
+            "top_symbol": "CRDO",
+            "top_signal": "neutral",
+            "top_score": 37,
+            "stock_count": 4
+          },
+          {
+            "sector_key": "servers_thermal",
+            "sector": "Servers and Thermal Management",
+            "signal": "neutral",
+            "avg_score": 40,
+            "avg_change_5d_pct": -7.99,
+            "avg_relative_strength_pct": -1.5,
+            "sector_trend": "negative",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 2
+            },
+            "top_symbol": "VRT",
+            "top_signal": "neutral",
+            "top_score": 38,
+            "stock_count": 2
+          },
+          {
+            "sector_key": "battery_storage",
+            "sector": "Battery and Energy Storage",
+            "signal": "neutral",
+            "avg_score": 43,
+            "avg_change_5d_pct": -2.05,
+            "avg_relative_strength_pct": -0.35,
+            "sector_trend": "negative",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 3
+            },
+            "top_symbol": "SLDP",
+            "top_signal": "neutral",
+            "top_score": 40,
+            "stock_count": 3
+          },
+          {
+            "sector_key": "hyperscale_cloud",
+            "sector": "Hyperscale Cloud",
+            "signal": "neutral",
+            "avg_score": 43,
+            "avg_change_5d_pct": -6.11,
+            "avg_relative_strength_pct": -2.52,
+            "sector_trend": "negative",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 4
+            },
+            "top_symbol": "ORCL",
+            "top_signal": "neutral",
+            "top_score": 41,
+            "stock_count": 4
+          },
+          {
+            "sector_key": "energy_infrastructure",
+            "sector": "Energy Infrastructure",
+            "signal": "neutral",
+            "avg_score": 47,
+            "avg_change_5d_pct": -3.39,
+            "avg_relative_strength_pct": -3.14,
+            "sector_trend": "flat",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 1
+            },
+            "top_symbol": "VST",
+            "top_signal": "neutral",
+            "top_score": 47,
+            "stock_count": 1
+          }
+        ],
+        "mode": "premarket",
+        "language": "en",
+        "llm_synthesis_used": false,
+        "llm_synthesis_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+        "disclaimer": "Generated from public market data and news for research and education. Not financial advice; data may be delayed, incomplete, or wrong."
+      }
+    },
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 49,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 50697631,
+          "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+          "url": "",
+          "score": 675,
+          "created_at": "2026-11-30T09:28:41Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50697631",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50699217,
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "url": "https://weights-as-code.pages.dev/",
+          "score": 457,
+          "created_at": "2026-11-30T13:00:19Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50699217",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50699609,
+          "title": "We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "score": 297,
+          "created_at": "2026-11-30T13:35:52Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50699609",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50705136,
+          "title": "CrowdGPT – A Collaboratively Trained AI",
+          "url": "https://www.crowdgpt.net/",
+          "score": 192,
+          "created_at": "2026-11-30T19:48:01Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50705136",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50699176,
+          "title": "AI is now smarter than me",
+          "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+          "score": 179,
+          "created_at": "2026-11-30T12:56:40Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50699176",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50703573,
+          "title": "No WiFi on British Airways today: SSL certificate expired",
+          "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+          "score": 167,
+          "created_at": "2026-11-30T18:13:02Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50703573",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50703563,
+          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+          "score": 160,
+          "created_at": "2026-11-30T18:11:45Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50703563",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 50701430,
+          "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+          "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+          "score": 127,
+          "created_at": "2026-11-30T15:52:05Z",
+          "comments_url": "https://news.ycombinator.com/item?id=50701430",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 8
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "stars_today": 1514,
+          "total_stars": 30098,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "stars_today": 910,
+          "total_stars": 330746,
+          "language": "Shell",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+          "stars_today": 724,
+          "total_stars": 68788,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind",
+          "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+          "stars_today": 683,
+          "total_stars": 73648,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "cursor/plugins",
+          "url": "https://github.com/cursor/plugins",
+          "description": "Cursor plugin specification and official plugins",
+          "stars_today": 249,
+          "total_stars": 20611,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+          "stars_today": 796,
+          "total_stars": 213724,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "nginx/nginx",
+          "url": "https://github.com/nginx/nginx",
+          "description": "The official NGINX Open Source repository.",
+          "stars_today": 145,
+          "total_stars": 34009,
+          "language": "C",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "openvinotoolkit/openvino",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+          "stars_today": 144,
+          "total_stars": 13296,
+          "language": "C++",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "stars_today": 685,
+          "total_stars": 76174,
+          "language": "HTML",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 49,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 907
+  },
+  "quote_of_day": [],
+  "hitokoto": [
+    {
+      "quote": "理智不是一个统计学概念。",
+      "author": "1984",
+      "source": "1984",
+      "category": "d"
+    }
+  ],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 50697631,
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "url": "",
+      "score": 675,
+      "created_at": "2026-11-30T09:28:41Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50697631",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50699217,
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "score": 457,
+      "created_at": "2026-11-30T13:00:19Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50699217",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50699609,
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "score": 297,
+      "created_at": "2026-11-30T13:35:52Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50699609",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50705136,
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "score": 192,
+      "created_at": "2026-11-30T19:48:01Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50705136",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50699176,
+      "title": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "score": 179,
+      "created_at": "2026-11-30T12:56:40Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50699176",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50703573,
+      "title": "No WiFi on British Airways today: SSL certificate expired",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "score": 167,
+      "created_at": "2026-11-30T18:13:02Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50703573",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50703563,
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "score": 160,
+      "created_at": "2026-11-30T18:11:45Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50703563",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 50701430,
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "score": 127,
+      "created_at": "2026-11-30T15:52:05Z",
+      "comments_url": "https://news.ycombinator.com/item?id=50701430",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars_today": 1514,
+      "total_stars": 30098,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars_today": 910,
+      "total_stars": 330746,
+      "language": "Shell",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "stars_today": 724,
+      "total_stars": 68788,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars_today": 683,
+      "total_stars": 73648,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars_today": 249,
+      "total_stars": 20611,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "stars_today": 796,
+      "total_stars": 213724,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "stars_today": 145,
+      "total_stars": 34009,
+      "language": "C",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "stars_today": 144,
+      "total_stars": 13296,
+      "language": "C++",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "stars_today": 685,
+      "total_stars": 76174,
+      "language": "HTML",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "us_stocks": [
+    {
+      "symbol": "SANM",
+      "name": "Sanmina",
+      "sector": "Manufacturing",
+      "sector_key": "manufacturing",
+      "benchmark_etfs": [
+        "XLI",
+        "SMH"
+      ],
+      "signal": "bearish",
+      "score": 34,
+      "confidence": "low",
+      "setup_type": "risk_watch",
+      "price": 150.0,
+      "previous_close": 151.45,
+      "premarket_change_pct": -0.96,
+      "change_5d_pct": -12.06,
+      "change_20d_pct": -21.17,
+      "volume_ratio": 0.93,
+      "relative_strength_pct": -7.5,
+      "sector_trend": "negative",
+      "news_sentiment": "sparse",
+      "news_count": 0,
+      "earnings_status": "10-K",
+      "summary": "Bearish/risk setup from -1.0% vs previous close, negative sector tape.",
+      "drivers": [
+        "Move vs previous close: -1.0%.",
+        "5-day relative strength: -7.5 pts.",
+        "Recent filing/event forms: 10-K."
+      ],
+      "invalidation": [
+        "Improves if price reclaims previous close and negative headlines are not confirmed."
+      ],
+      "risk_flags": [],
+      "sources": [],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-11-25",
+          "accession_number": "0001104659-26-132051",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-17",
+          "accession_number": "0001104659-26-129042",
+          "provider": "sec"
+        },
+        {
+          "form": "10-K",
+          "filed_at": "2026-11-17",
+          "accession_number": "0000897723-26-000048",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "sparse",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/sanm",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=SANM&owner=exclude"
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "sector": "Foundry",
+      "sector_key": "foundry",
+      "benchmark_etfs": [
+        "SMH",
+        "SOXX"
+      ],
+      "signal": "neutral",
+      "score": 35,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 58.93,
+      "previous_close": 59.2,
+      "premarket_change_pct": -0.46,
+      "change_5d_pct": -0.37,
+      "change_20d_pct": -42.98,
+      "volume_ratio": 0.81,
+      "relative_strength_pct": 8.56,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "13F-HR, 4",
+      "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -0.5%.",
+        "5-day relative strength: +8.6 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [
+        "negative headline: INTC SHAREHOLDER NOTICE: Intel Corporation Investors with Substantial Losses Have Opportunity to Lead the Intel Class Action Lawsuit - PR Newswire"
+      ],
+      "sources": [
+        {
+          "title": "Billionaire George Soros' Fund Grew Its Intel Stake 2,730% to $340 Million, Making It the Top Holding - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRkxLU2JPUUdDZ0tsN3lRRUttaUlWcnJiQWQ5Z1pEWjktSERtWHRhaDBLVVl2cW91WWE1VDU1bmV0MzNCRVlUOHdzbXBqNElRb0Npa1Z6UkFvNThVY0xEZG1CTk5aM25SYWptekF3dkpZSGZqOG1xQnhxdC1JNFd6Y2tZQnlrWFZDOUJJZnRndVFZN2pla0FSSDlmUkJJdGZVaEtwZHdKS043VWtmdG1VbnBOUXhnYk43dWZpY2dqMzBDQ2c3NzhIbWtVQ3RrUlZnNGhzZWRkNA?oc=5",
+          "domain": "https://247wallst.com",
+          "published_at": "2026-11-30T21:44:00+00:00",
+          "provider": "google_news_rss",
+          "source": "24/7 Wall St."
+        },
+        {
+          "title": "Google Reportedly Picks Intel’s EMIB-T Packaging for Its 9th-Gen TPU. Good News for Intel’s Foundry - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTFF3bURQTWtVMkYzTmhKMk9RR0VIQ29MeDNrdTJPdGNPMkEzYjU0a3Mwb3F3c3NZVHc2eUtHOHNYRktmME90aTFrdDVManBFNXR5X3hRTVdDZTVYLWVSMHRSdW8zckhvQXRlNTB6UTNQZ05LNlRBaDZNN0RmYS04M1JmMGlnUjVMMk5xU2ZuYmRfal9RVXJfWEZKTQ?oc=5",
+          "domain": "https://finance.yahoo.com",
+          "published_at": "2026-11-30T11:07:55+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "INTC SHAREHOLDER NOTICE: Intel Corporation Investors with Substantial Losses Have Opportunity to Lead the Intel Class Action Lawsuit - PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdVF5SEdMNk40WnJveVVoTWFNQUNUcGZiN1B0RnUtTWFVR253WXg5SE9DeDRoNF84U05kVkxMMkUzbU55X29Xb21ZelJ3RHlnTVB5M25aSmxpYUxteWhOWkV3U013QW9fcG5xQU5yejgwMDVHNlllTDRkVWVCZTM0aFJDU1JQc2tBSmR1ZUxpa0hTajZ2SUZtRjhydHV6clFzRWUzc2tGa2FhX1VqdkwtaHBnNDNvWFhXR3A3Y2FSU2E1b1VMRThTMGRkNEpqd25rTkdsSUhTQjR6RVVrcU5QTk5KWEwtbGhSVXBKZHZpbkR6V1ZoajZveHJLZ1FYZ2wzNXpIdFlhUXIzVXBhZEhlaW0xR1hxQQ?oc=5",
+          "domain": "https://www.prnewswire.com",
+          "published_at": "2026-11-30T16:53:00+00:00",
+          "provider": "google_news_rss",
+          "source": "PR Newswire"
+        }
+      ],
+      "filings": [
+        {
+          "form": "13F-HR",
+          "filed_at": "2026-11-16",
+          "accession_number": "0000050863-26-000197",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-04",
+          "accession_number": "0000050863-26-000195",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-02",
+          "accession_number": "0000050863-26-000194",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/intc",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=INTC&owner=exclude"
+    },
+    {
+      "symbol": "IREN",
+      "name": "IREN Ltd",
+      "sector": "Compute Mining",
+      "sector_key": "compute_mining",
+      "benchmark_etfs": [
+        "WGMI",
+        "BTC-USD"
+      ],
+      "signal": "neutral",
+      "score": 36,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 14.96,
+      "previous_close": 14.89,
+      "premarket_change_pct": 0.47,
+      "change_5d_pct": -15.68,
+      "change_20d_pct": -55.44,
+      "volume_ratio": 0.99,
+      "relative_strength_pct": -0.84,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "SCHEDULE 13G",
+      "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: +0.5%.",
+        "5-day relative strength: -0.8 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "IREN Stock Is Surging Today After a Steep AI Infrastructure Selloff - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDNsMUc5Zm53TzZLVnVvSVd3Y3F6VU5EbWplb2hoVjF6djZaTkpwaDltSzFPcXNaWkJzV3Y4VVZjYVhjSXRyVEd4SUJkdWYySlhQWU9vaUloNkd2cUZEQ2ZZb0lXaDhVRGpFVnVlR1liZWc4bzRiN2M5QVlYeU1vWlJtTkM5Z1pUMnlvVmROTWppenpTd19OUVN3eTlzVmFNS3lObEo3SFVpSWtuVFBSQ3lpS21pLVdHR0ZMTw?oc=5",
+          "domain": "https://www.benzinga.com",
+          "published_at": "2026-11-30T20:13:56+00:00",
+          "provider": "google_news_rss",
+          "source": "Benzinga"
+        },
+        {
+          "title": "Why is IREN stock surging today? - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYW9iNm9vSVlYMVNPNi1Tck50NU0xMDVCei12RENSWnZOcDdrc0tOcHZrVUxjeFhyYTR2REpqY0tYMWJvS3B3VWQtamhmRzFCOTg2ZkpUM2RDY3kwYmE1NkdnemV6VE1NblBNVFhIS0FybVZFOUxXUURfOWFNYi1pdVBoM2RlNFl5aTZpTUtwU0o2T2xVQVN2Tg?oc=5",
+          "domain": "https://www.investing.com",
+          "published_at": "2026-11-30T15:07:46+00:00",
+          "provider": "google_news_rss",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Trending Industry Today: IREN Ltd Leads Gains In Crypto Mining Stocks - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNkEtVmNoS3ZxSzhYR3pyTGRwOUxpMWhMVzN1dF91a2pZUmd2eHhUd0FLMkowQVhxa2hhbFNMSExPZmpCYllLbGYtVnJWQnRXb2lBR0dSbnp5eXAwcHBBQlZNVVVqTTdza1NTS3cteFZicDdDSGpjamxlS3o3SG9BZVQwWUpOdnR4ZU5Xc3BCNkpTU3EweDB6bGFrNVZ4ODlXUFRYUWtBbWM?oc=5",
+          "domain": "https://www.moomoo.com",
+          "published_at": "2026-11-30T15:25:13+00:00",
+          "provider": "google_news_rss",
+          "source": "Moomoo"
+        }
+      ],
+      "filings": [
+        {
+          "form": "SCHEDULE 13G",
+          "filed_at": "2026-11-19",
+          "accession_number": "0001104659-26-130230",
+          "provider": "sec"
+        },
+        {
+          "form": "SCHEDULE 13G",
+          "filed_at": "2026-11-18",
+          "accession_number": "0001595888-26-000170",
+          "provider": "sec"
+        },
+        {
+          "form": "SCHEDULE 13G",
+          "filed_at": "2026-11-16",
+          "accession_number": "0001446580-26-000110",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/iren",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=IREN&owner=exclude"
+    },
+    {
+      "symbol": "CRDO",
+      "name": "Credo Technology",
+      "sector": "Networking Equipment",
+      "sector_key": "networking_equipment",
+      "benchmark_etfs": [
+        "IGN",
+        "XLK"
+      ],
+      "signal": "neutral",
+      "score": 37,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 120.34,
+      "previous_close": 120.43,
+      "premarket_change_pct": -0.07,
+      "change_5d_pct": -13.13,
+      "change_20d_pct": -38.51,
+      "volume_ratio": 0.99,
+      "relative_strength_pct": -8.24,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "4",
+      "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -0.1%.",
+        "5-day relative strength: -8.2 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "What Makes Credo Technology Group Holding Ltd (CRDO) an AI Beneficiary - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVVSd3NkUndZdV90SGRIYnREM3FoYkxyZEFnaW9HVjFPcUFOaVdBTGQ1dFc3ZXpPMk5OU0VvR2NMd3J4U3EtanMzUGdvUWdEX0xqb0dtUm1yb1ZtWnZlUTQ1RkZzb3NKM1dwN0NtaGJQYmZaVTBwN2txV0w5V3MyUXNLd3o5WFJ1aTgtMmFxajZYRzFwdGNmVVZQT0ZRcGlFblE?oc=5",
+          "domain": "https://finance.yahoo.com",
+          "published_at": "2026-11-30T18:12:26+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Credo Technology heads into Q2 earnings with strong estimates but valuation concerns (CRDO:NASDAQ) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObWJwSVVFbDNXR1hsTXdwMnByXzhlaW5pVmR1ZnNzSlJWUE9jU3dNcWtkQktDS3FOMW1TNVQ2MGNHR3MxSjFBTTFCS0hCV0RocG9Wam5nbEU2Z3R4ZzdocVF4Q1NWRl9KNG91ZGVOUE1LSHJ6OWJPeU5sejlzc25kaU8zZ0MzZw?oc=5",
+          "domain": "https://seekingalpha.com",
+          "published_at": "2026-11-30T17:20:43+00:00",
+          "provider": "google_news_rss",
+          "source": "Seeking Alpha"
+        },
+        {
+          "title": "Credo Tech Stock Rises Ahead Of Earnings - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYWJFTzEyM3Z0RUNkN1p6aWpGbFV6dHZBalg2Sm9RcWNaY0NROTI0bHhERnRQTVNlZXF6MUdETFZTLTJGRGV6OWNUWUNzSHBsSDlHam8xSDM2d1pXVVNBVGZKY1lFZHVpLXlUYUtGZFNBamM0UEtBWEwxQ0hOODdUYWkzMDh6ZDlLV3dReXQ5aVdQaEdVRUdBTQ?oc=5",
+          "domain": "https://www.benzinga.com",
+          "published_at": "2026-11-30T13:15:08+00:00",
+          "provider": "google_news_rss",
+          "source": "Benzinga"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-11-23",
+          "accession_number": "0001628280-26-075508",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-10-29",
+          "accession_number": "0001628280-26-068203",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-10-22",
+          "accession_number": "0001628280-26-066888",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/crdo",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=CRDO&owner=exclude"
+    },
+    {
+      "symbol": "CIEN",
+      "name": "Ciena",
+      "sector": "Networking Equipment",
+      "sector_key": "networking_equipment",
+      "benchmark_etfs": [
+        "IGN",
+        "XLK"
+      ],
+      "signal": "neutral",
+      "score": 38,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 277.94,
+      "previous_close": 276.25,
+      "premarket_change_pct": 0.61,
+      "change_5d_pct": -8.92,
+      "change_20d_pct": -33.15,
+      "volume_ratio": 0.91,
+      "relative_strength_pct": -4.02,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "4",
+      "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: +0.6%.",
+        "5-day relative strength: -4.0 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Ciena Corporation (CIEN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNcDFRd2JjNl9iX0ZmR3BXaTFIeFBRazNXNURDeWRBZ01UWHJyNEVnSHBlUlQ3Y2hBS3hKLUdwUXlyc25hOExkM2RDX2RhdGpPYkE?oc=5",
+          "domain": "https://ca.finance.yahoo.com",
+          "published_at": "2026-11-30T08:45:02+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "Ciena stock price target maintained at $550 by BofA ahead of Q4 results - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS2EzbUItRFZMNk91UHV6VlNUamlPY1dhWVQxcDdtYlUwb0s5Ni1pWUEtY3lFTms4cFo5Q2NVem8wSVg5RV9EVW1RZ2pmN2lscDdYcFExemNXZ1ZVNlVmMDRfZ1FtS3VfQzVGX1VkMWNval90RFRvRnhFcEZqb2xyUF9zcnVMQ3AzLWtxMllNQUlxczdEbGFXSm00aTBCQmEzdWFFSXhSY3F2ei1RNUd4YWJqYkNLR2tkc0dJa095VnBsWWpWODNkV2pR?oc=5",
+          "domain": "https://www.investing.com",
+          "published_at": "2026-11-30T10:58:32+00:00",
+          "provider": "google_news_rss",
+          "source": "Investing.com"
+        },
+        {
+          "title": "NextNav, Keel Infrastructure, Coherent, Everpure, and Ciena stocks trade up, what you need to know - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORDB1T0pzVzFFNks4OG9HMWZuRmlHRF9Td1hqN1lpYk5UUnFPRG1SMEplV2k5YlNBNHRabVVxR1BTa05zTFNMZ3pVblJub2M4ZWE3YUh0Y2l1bERST1RoRzBDbUNPdHpyQmk4eW4zTmNwR1JaUDk3RmlON3R2c0ZnNFNXVmZabzdzYlNFUS1BTWtiQkFDZTViQ0JIdWtPY1JxbEVBRUNBZFJ3NHpJSlZSRlhMZWNYM3lkNzlTeHVoWWViT0p1ZHRpWC1iUXNfTVNKYlBDZkdWc1Q1MHhHU3d0OWhtdUZLaFZJV2c?oc=5",
+          "domain": "https://www.tradingview.com",
+          "published_at": "2026-11-30T16:00:42+00:00",
+          "provider": "google_news_rss",
+          "source": "TradingView"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-11-19",
+          "accession_number": "0002080157-26-000020",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-17",
+          "accession_number": "0001444157-26-000031",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-17",
+          "accession_number": "0001032553-26-000050",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/cien",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=CIEN&owner=exclude"
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "sector": "Foundry",
+      "sector_key": "foundry",
+      "benchmark_etfs": [
+        "SMH",
+        "SOXX"
+      ],
+      "signal": "neutral",
+      "score": 38,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 366.71,
+      "previous_close": 365.01,
+      "premarket_change_pct": 0.47,
+      "change_5d_pct": -5.59,
+      "change_20d_pct": -22.11,
+      "volume_ratio": 1.23,
+      "relative_strength_pct": 3.33,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "4, 6-K",
+      "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: +0.5%.",
+        "5-day relative strength: +3.3 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMR2h0akNRSnVrM0YzN2FUMXNJZ1dSWHFoOUFDOU15MFh4MG04VEVCU3B4aFNRQ1pzTnozb2dJM3JvOHpXREFGYndMRno2QXY0?oc=5",
+          "domain": "https://uk.finance.yahoo.com",
+          "published_at": "2026-11-30T17:50:37+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance UK"
+        },
+        {
+          "title": "Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUk3aWxrRUsxMm9rZGZCV0dUeWFHaFFqOGZINmUxVWowNkluNk90a0pJSk9XSkVudDdJTVVjVGNPeWQ5RU90enF6MUJvQ0tEdmg3UUdPWV9MdmQxaFozTjAwbUV5a1FpS1VqSGJOU2NxTDNHOHdCMXQ4WWVGLUdkbGJUbjFKTFhsMWw3aG0teUZnalFnd1d5M2xpVlFxYm10SURKelhlcHZhNm13WWcwSEdudmM?oc=5",
+          "domain": "https://finance.yahoo.com",
+          "published_at": "2026-11-30T22:40:53+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Why TSMC Stock Is Climbing Today Ahead of Trump’s Arizona Plant Visit? - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVJRQVlVLVQ1a3BtR05ETk1hVWpfMlc5U0x4Y2l1QmRzYy1xMW9McjV6c2ZJZnVCMHRxS1ZNQWlIUmZabGVicGt4VmtWYWViVHZITjRmS1hnWllBQkhNMWJJek5GNXlJMHJ3Ym9HWTVobVFwSHVNQUhTeW9BQ0NZRXR5RzFxUWF4aDB5dnk3RThmY3l4a0xub0tjZjkwRjAzSXRuaWRiUE9Pc1Y2VV9vMzNkcXRqTW1GREl4NXd3?oc=5",
+          "domain": "https://www.benzinga.com",
+          "published_at": "2026-11-30T13:26:30+00:00",
+          "provider": "google_news_rss",
+          "source": "Benzinga"
+        }
+      ],
+      "filings": [
+        {
+          "form": "6-K",
+          "filed_at": "2026-11-25",
+          "accession_number": "0001046179-26-000807",
+          "provider": "sec"
+        },
+        {
+          "form": "6-K",
+          "filed_at": "2026-11-25",
+          "accession_number": "0001046179-26-000805",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-20",
+          "accession_number": "0002114032-26-000002",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/tsm",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=TSM&owner=exclude"
+    },
+    {
+      "symbol": "VRT",
+      "name": "Vertiv Holdings",
+      "sector": "Servers and Thermal Management",
+      "sector_key": "servers_thermal",
+      "benchmark_etfs": [
+        "SMH",
+        "XLK"
+      ],
+      "signal": "neutral",
+      "score": 38,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 187.65,
+      "previous_close": 187.53,
+      "premarket_change_pct": 0.06,
+      "change_5d_pct": -10.85,
+      "change_20d_pct": -28.64,
+      "volume_ratio": 0.84,
+      "relative_strength_pct": -4.37,
+      "sector_trend": "negative",
+      "news_sentiment": "positive",
+      "news_count": 3,
+      "earnings_status": "10-Q, 8-K",
+      "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: +0.1%.",
+        "5-day relative strength: -4.4 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Vertiv Holdings Co (VRT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LT1pWN19FaU1Ec3psd2ZLLW5VTkpOQktrZWZ1ekt5Mzk3aFRuQ2stUE00LXlyRlNvZnFXdXlxVU1DQ0lrX1Y2NENMUVRQamVE?oc=5",
+          "domain": "https://ca.finance.yahoo.com",
+          "published_at": "2026-11-30T21:00:09+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "Vertiv Holdings Co (VRT) stock price, news, quote and history - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQcXdFSmhEN1hFSUtDZ0hkSUVXc0llSVFMOEJEajc0aDl2UWM5bDlUNXpUS1VBZmVOUDZMa1MwZjJndlhXcmpuQmx0TkNzMmkz?oc=5",
+          "domain": "https://au.finance.yahoo.com",
+          "published_at": "2026-11-30T21:00:08+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance Australia"
+        },
+        {
+          "title": "Vertiv (NYSE:VRT) Stock Price Up 4.9% - What's Next? - MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWtqRzZYQ1hXZ043Y2ZNUVNOamphTEtzb1d6WEdiWDRETi1KRGlZRXp6dWY5b0VlTWdqbEhnLXZWbG1BaDlhT2tRdlFvX01ObU5ISmdCLUg5RWQtdGo1eEpydTVWclR1M3oyWHZOOFJmYjdiTDhWQy1UdVZFMncybWk2YkhlSW16MTJYaE10dExCZnE4MlRaYTdmMnV0c3pNY3lGbHNrYw?oc=5",
+          "domain": "https://www.marketbeat.com",
+          "published_at": "2026-11-30T22:24:03+00:00",
+          "provider": "google_news_rss",
+          "source": "MarketBeat"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-11-17",
+          "accession_number": "0001628280-26-074512",
+          "provider": "sec"
+        },
+        {
+          "form": "8-K",
+          "filed_at": "2026-11-13",
+          "accession_number": "0001628280-26-073564",
+          "provider": "sec"
+        },
+        {
+          "form": "10-Q",
+          "filed_at": "2026-10-28",
+          "accession_number": "0001628280-26-067893",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/vrt",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=VRT&owner=exclude"
+    },
+    {
+      "symbol": "HUT",
+      "name": "Hut 8",
+      "sector": "Compute Mining",
+      "sector_key": "compute_mining",
+      "benchmark_etfs": [
+        "WGMI",
+        "BTC-USD"
+      ],
+      "signal": "neutral",
+      "score": 39,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 56.52,
+      "previous_close": 56.35,
+      "premarket_change_pct": 0.3,
+      "change_5d_pct": -14.62,
+      "change_20d_pct": -29.7,
+      "volume_ratio": 0.94,
+      "relative_strength_pct": 0.22,
+      "sector_trend": "negative",
+      "news_sentiment": "positive",
+      "news_count": 3,
+      "earnings_status": "8-K",
+      "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: +0.3%.",
+        "5-day relative strength: +0.2 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Summary Notice of Pendency and Proposed Settlement of Stockholder Derivative Matters - Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVDd3U3BCc2lNV0VWcE1RTlctZmJjSy1tNE5KcW5MTWNVZWIzVTgxNDAwUVFJWnM3RXJzb19DYzRFWjdxbnh4ODR0eDRyajVFcjM3VmJmVjIyNlNneEhfU2Q0eXBGRzBDMk90bUtoSUxrdzlqTUhTcG1xbmRVQzd4TGt1MU42MUJweVNzUzdETS10ZUhJbm1CTlBnREdfRmtEbG9wZ1p4bmZxNjEtTzFhU1UtVzFoWVhhYTdJajRpRGgxSEhveHlnNWpPMFZwZGo5N1ZxbjJnSVNwS2piRnc?oc=5",
+          "domain": "https://www.morningstar.com",
+          "published_at": "2026-11-30T21:30:00+00:00",
+          "provider": "google_news_rss",
+          "source": "Morningstar"
+        },
+        {
+          "title": "HUT climbs as buyers dominate intraday trading - Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOWdCcDljZHFNcDB1RG5iVXVtdU5ISkRLTzZteExjRjNGSGxaQnAwc1hNNzR1UnZMMFZieEhUMGxyM3hodVItdjF2SGJDNHZ4cmlxSTVaSkQ4SzgybGdRakdQMEdhREVGcXlOeDltbElHUGU5RnVYRUg5Y0QtUlRRQktn?oc=5",
+          "domain": "https://tradersunion.com",
+          "published_at": "2026-11-30T17:02:37+00:00",
+          "provider": "google_news_rss",
+          "source": "Traders Union"
+        },
+        {
+          "title": "Hut 8 (NASDAQ:HUT) Stock Picked Up by Analysts at Compass Point - MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjdwdkljR2ZlandtRUZuLWNqZVpuWEJfa21wTnkycnFGc2FlVlFSTmthUFBMdlEzQmpGYTIwRjYzUmY4ZVlYM0ZZc0lSMXN0eHJtQVU0Y085aTBVYnB5b2RkVDVrZGFQbmdJbmRWaU9MRTZCTDlkSWlGeS1jV0VoeHJNOUtIT1puNnJjQlZEV1JGa2FfLTQ2MER2S080OVFLV2hLMnJDMWNuZWVvNTZscDhqMTM4aHU0MnVhZWpQLVo?oc=5",
+          "domain": "https://www.marketbeat.com",
+          "published_at": "2026-11-30T14:11:57+00:00",
+          "provider": "google_news_rss",
+          "source": "MarketBeat"
+        }
+      ],
+      "filings": [
+        {
+          "form": "8-K",
+          "filed_at": "2026-11-30",
+          "accession_number": "0001104659-26-132818",
+          "provider": "sec"
+        },
+        {
+          "form": "SCHEDULE 13G/A",
+          "filed_at": "2026-11-16",
+          "accession_number": "0000919574-26-008120",
+          "provider": "sec"
+        },
+        {
+          "form": "SCHEDULE 13D/A",
+          "filed_at": "2026-11-13",
+          "accession_number": "0001104659-26-127278",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/hut",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=HUT&owner=exclude"
+    },
+    {
+      "symbol": "APH",
+      "name": "Amphenol",
+      "sector": "Networking Equipment",
+      "sector_key": "networking_equipment",
+      "benchmark_etfs": [
+        "IGN",
+        "XLK"
+      ],
+      "signal": "neutral",
+      "score": 40,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 77.85,
+      "previous_close": 79.25,
+      "premarket_change_pct": -1.76,
+      "change_5d_pct": -4.26,
+      "change_20d_pct": -9.73,
+      "volume_ratio": 0.99,
+      "relative_strength_pct": 0.64,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "144, 4",
+      "summary": "Watchlist item from -1.8% vs previous close, negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -1.8%.",
+        "5-day relative strength: +0.6 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "A $35 Million Amphenol Stock Sale Just Hit the SEC on Black Friday - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXNiUWdlVmVZXzJTck94ZnBJeVhFa3l0Mk1DQjl1eFgyRU5qWExkLTdKYTVhQlpNdXFJSUMzWTJ2TVhYd3VYclYxejNUQzJwdnI3eVZsSHJZZU1nSU1rOUNfd3RUN1FNVktnaXRwM1lhTExsaEsxMndRczVwaXhQNmFtMGJDUFRKVlhHX3ZXeDctOVFvVjcxNHBSZw?oc=5",
+          "domain": "https://finance.yahoo.com",
+          "published_at": "2026-11-30T17:42:14+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "A $35 Million Amphenol Stock Sale Just Hit the SEC on Black Friday - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWFvTG9EWTQtUXROUVE1bjZyZkFFdHJMQUd3SzR6bzFtREJQVkJmRGJhaUxGUExsUEl2S2xValJIbzIwOFJITDVId2FoYXZTSWYxdEhCYnhENjlWOUg5akZpN2V2c0g0VzhqZ1lUc216cE5KSjZYaWNBYXRETVJzMWhGOWlLYlVXUE41MzcwWFAtZE1QaE9tS0hEY2Fia2RwZGpzZFVNYUhDTHRtM1E?oc=5",
+          "domain": "https://247wallst.com",
+          "published_at": "2026-11-30T17:42:00+00:00",
+          "provider": "google_news_rss",
+          "source": "24/7 Wall St."
+        },
+        {
+          "title": "After selling $35M in stock, Amphenol (APH) officer Luc Walter proposes another sale. - Stock Titan",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVHRXOFpWOFBhVFhFa3cyaEdTeXFYRDFDT0YtQjdQMmhJOVk2aFcwNjd4bjJ4T1ZXN2tLcEsyZnl1TU9hV0hxY0RVR2h1c2VsMWxwM3hBUDJGTGZwekkxQ0RwTXFkTWtWZFA0N3Ztb3FHYmJaRXZwR1h5cFRtcm9TQVNldFMtZmh2N0V0cnBrbkhDYjNvQ1M4?oc=5",
+          "domain": "https://www.stocktitan.net",
+          "published_at": "2026-11-30T21:12:03+00:00",
+          "provider": "google_news_rss",
+          "source": "Stock Titan"
+        }
+      ],
+      "filings": [
+        {
+          "form": "144",
+          "filed_at": "2026-11-30",
+          "accession_number": "0001950047-26-011606",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-30",
+          "accession_number": "0001104659-26-132798",
+          "provider": "sec"
+        },
+        {
+          "form": "144",
+          "filed_at": "2026-11-27",
+          "accession_number": "0001950047-26-011585",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/aph",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=APH&owner=exclude"
+    },
+    {
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "sector": "Compute Mining",
+      "sector_key": "compute_mining",
+      "benchmark_etfs": [
+        "WGMI",
+        "BTC-USD"
+      ],
+      "signal": "neutral",
+      "score": 40,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 11.88,
+      "previous_close": 11.91,
+      "premarket_change_pct": -0.25,
+      "change_5d_pct": -16.42,
+      "change_20d_pct": -25.26,
+      "volume_ratio": 0.88,
+      "relative_strength_pct": -1.58,
+      "sector_trend": "negative",
+      "news_sentiment": "positive",
+      "news_count": 3,
+      "earnings_status": "SCHEDULE 13G, SCHEDULE 13G/A",
+      "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -0.2%.",
+        "5-day relative strength: -1.6 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "TeraWulf Jumps 10% as AI Data Center Stocks Extend Rebound; Cipher Digital Rallies 9%, Applied Digital Climbs 6% - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMHFWRzZjMXhxNFZKeVUweDNib0RmQ0hiWFYxdHN2cGlpdGxEX3QyanQxeVJtX0ZyM0s4MVdXMTBXVUh3U2FvajZUREFzeUtDVG9RbWJNNmlWY2dsNEs0VnBlWUgxYS1aWHlmd1hfa1p2SGI0cndMWW5MUERnUjlHbUZOZFpCRjk5SmRUY1Ztd2Q0LWM1YVBPMFh4SlpycXMzcGtYcFRkN1RQNXZQVGR0ZC1ELWhMZkQ5TGtXdUdxX0gtaDQzWUFVZTJxRFZtdG1NUnlMNlIxOUpDSjZXRElWRG1MQVJ3UQ?oc=5",
+          "domain": "https://247wallst.com",
+          "published_at": "2026-11-30T19:02:00+00:00",
+          "provider": "google_news_rss",
+          "source": "24/7 Wall St."
+        },
+        {
+          "title": "TeraWulf (NASDAQ:WULF) Stock Price Up 10.4% - Still a Buy? - MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSlZmZ1FOM2xMbVdrTW1ZNlRpSENkR0VHVmlobU5PRDNvMVJLVnpQODIybC03WGs5UEV0ODJ1S3h0MUNEV2JfenhLNjFxaE5ZSUkybUpFX3JfRXk2UUNGaktUNjRwOWoyU0FxY21DZnEyYzJ1V0VkX09kWDN3ci1wMmtQOEdERUpkSjZKc1N3aEVSZWpxUURmdzhaTGxyZlg0UTZkVzlCdjJTeXNrVE9ISw?oc=5",
+          "domain": "https://www.marketbeat.com",
+          "published_at": "2026-11-30T18:29:04+00:00",
+          "provider": "google_news_rss",
+          "source": "MarketBeat"
+        },
+        {
+          "title": "Weekly Recap: Anthropic deal and pending Muskie site expansion - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVzV2Tl9IY0pQejF0Qk1Jb2toWnNkTW1mNDgtaDNvWUw1d09hT3FxZHQ2LTc0b2tQazdpbzNBRzB6dFRDU1NtU0N2bmYxWHRVTFY1aHpNZGFHU1dCcEhCc2d6UWFhcEFFZlFJRDJBQ2FUbTNUQkhwVmRUYmNtd3RhcU90aU9VLVRTcUFRMTFQVEJyY2N2SHM0YThLZW9nZEhOY3NTT29zRlpfTTd5cld2elJBWkxXajFxWnN6VnJWd3E?oc=5",
+          "domain": "https://www.tradingview.com",
+          "published_at": "2026-11-30T11:00:00+00:00",
+          "provider": "google_news_rss",
+          "source": "TradingView"
+        }
+      ],
+      "filings": [
+        {
+          "form": "SCHEDULE 13G",
+          "filed_at": "2026-11-27",
+          "accession_number": "0001595888-26-000172",
+          "provider": "sec"
+        },
+        {
+          "form": "SCHEDULE 13G/A",
+          "filed_at": "2026-11-16",
+          "accession_number": "0000919574-26-008119",
+          "provider": "sec"
+        },
+        {
+          "form": "SCHEDULE 13G/A",
+          "filed_at": "2026-11-16",
+          "accession_number": "0001104659-26-128302",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/wulf",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=WULF&owner=exclude"
+    },
+    {
+      "symbol": "SLDP",
+      "name": "Solid Power",
+      "sector": "Battery and Energy Storage",
+      "sector_key": "battery_storage",
+      "benchmark_etfs": [
+        "ICLN",
+        "XLU"
+      ],
+      "signal": "neutral",
+      "score": 40,
+      "confidence": "low",
+      "setup_type": "baseline_watch",
+      "price": 1.48,
+      "previous_close": 1.47,
+      "premarket_change_pct": 0.63,
+      "change_5d_pct": -9.09,
+      "change_20d_pct": -31.71,
+      "volume_ratio": 0.98,
+      "relative_strength_pct": -7.39,
+      "sector_trend": "negative",
+      "news_sentiment": "sparse",
+      "news_count": 0,
+      "earnings_status": "10-Q, 8-K",
+      "summary": "Watchlist item from negative sector tape.",
+      "drivers": [
+        "Move vs previous close: +0.6%.",
+        "5-day relative strength: -7.4 pts.",
+        "Recent filing/event forms: 10-Q, 8-K."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [],
+      "filings": [
+        {
+          "form": "10-Q",
+          "filed_at": "2026-11-04",
+          "accession_number": "0001104659-26-122310",
+          "provider": "sec"
+        },
+        {
+          "form": "8-K",
+          "filed_at": "2026-11-03",
+          "accession_number": "0001104659-26-122107",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-10-01",
+          "accession_number": "0001844862-26-000026",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "sparse",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/sldp",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=SLDP&owner=exclude"
+    },
+    {
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "sector": "Compute Mining",
+      "sector_key": "compute_mining",
+      "benchmark_etfs": [
+        "WGMI",
+        "BTC-USD"
+      ],
+      "signal": "neutral",
+      "score": 41,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 6.35,
+      "previous_close": 6.32,
+      "premarket_change_pct": 0.47,
+      "change_5d_pct": -16.13,
+      "change_20d_pct": -37.88,
+      "volume_ratio": 0.83,
+      "relative_strength_pct": -1.29,
+      "sector_trend": "negative",
+      "news_sentiment": "positive",
+      "news_count": 3,
+      "earnings_status": "4, SCHEDULE 13G/A",
+      "summary": "Watchlist item from negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: +0.5%.",
+        "5-day relative strength: -1.3 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Rosenblatt reiterates Cipher Mining stock Buy rating ahead of AI event - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTjl6NUhNN1VzZlRZaFdXV0FkOFRGeWhQb1ZzSl83bDdSUzgzWWpHb2pOTVRkRlljcDhvMWkzWmdTaEZtSUxUaHVqek4zVUdHUDV1WW81UDNzN05uYjdvR3pKcTdPaFpmWGN5d2lXaUphcEItRUp2Mkk2RkswWkdPczJzV05UdGg2OEFPT29JM2hmRlByTGxldVRSbDZjLXQyVE9ZcFY4azZZSXJhYldsZml1S3A3d085RHhEVUVnTzJQX2tyaDdVWFZn?oc=5",
+          "domain": "https://www.investing.com",
+          "published_at": "2026-11-30T12:56:25+00:00",
+          "provider": "google_news_rss",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Cipher Mining (NASDAQ:CIFR) Shares Climb 8.5% - What's Next? - MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSkdyVjFiMTNscmRUbUxCS0d3SmtTREswZTQxb3VQeExjbG1CbGFfTnQ5ekNydXZPWHBTMkpEQzVvUnI1TUhzVzNUaDBDMjdHTGE5aXdGZVBHc25hR2hNbGZMR0xsbVItaDZLQXJKb3A4QTBuUmtnb2tFV0swUWx6SzBTX0lLNTNGZ2FLQkZyckhEWFFyQllxdXl1dTgtSm84MURBUlIzR2dHek56Q2Rqa0ln?oc=5",
+          "domain": "https://www.marketbeat.com",
+          "published_at": "2026-11-30T17:04:43+00:00",
+          "provider": "google_news_rss",
+          "source": "MarketBeat"
+        },
+        {
+          "title": "Cipher Mining's (CIFR) Buy Rating Reiterated at Rosenblatt Securities - MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkpUUHdaOVp6S3NkalVfTG5Td19CWjFqQ1ZSdnBFWUhfc0ZscXJLSWhPY3RMSmJRVmcyUzd4clRyY3FQNG9TeDNqdjhhaDN0S2EwandUX3ZvZzZLWDl6NXZwem5GakhaaVlFMGpoRVM4UTVqT1AyY1d4N2M3Zms0elZFY0VEQVUtWmNjeVN3VTljdzFPVnVxaVU0aWdDdHRvQ2pCV1ZwcVIyaDQ4ak5lbHJNVWtZdGJrSHFpUXJORlFnTGllWkE0?oc=5",
+          "domain": "https://www.marketbeat.com",
+          "published_at": "2026-11-30T13:09:41+00:00",
+          "provider": "google_news_rss",
+          "source": "MarketBeat"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-11-18",
+          "accession_number": "0001887623-26-000023",
+          "provider": "sec"
+        },
+        {
+          "form": "SCHEDULE 13G/A",
+          "filed_at": "2026-11-13",
+          "accession_number": "0000895421-26-000346",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-04",
+          "accession_number": "0001123292-26-001460",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/cifr",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=CIFR&owner=exclude"
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": [
+    {
+      "query": "London",
+      "label": "London, England, United Kingdom",
+      "resolved_name": "London",
+      "region": "England",
+      "country": "United Kingdom",
+      "latitude": 51.50853,
+      "longitude": -0.12574,
+      "timezone": "Europe/London",
+      "forecast_date": "2026-11-30",
+      "condition": "Moderate drizzle",
+      "weather_code": 53,
+      "temperature_c": 10.9,
+      "apparent_temperature_c": 7.6,
+      "temp_max_c": 13.1,
+      "temp_min_c": 7.9,
+      "humidity_pct": 92,
+      "wind_speed_kmh": 22.0,
+      "precipitation_probability_pct": 100,
+      "is_day": false,
+      "sunrise": "2026-11-30T07:42",
+      "sunset": "2026-11-30T15:55",
+      "source": "Open-Meteo",
+      "source_url": "https://open-meteo.com/"
+    }
+  ]
+}
