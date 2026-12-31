@@ -1,0 +1,2795 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T17:37:38.178504+00:00",
+  "sections_ordered": [
+    {
+      "key": "hitokoto",
+      "payload_key": "hitokoto",
+      "title": "一言",
+      "icon": "✦",
+      "items": [
+        {
+          "quote": "勇气是在黑夜中重新点燃火焰。",
+          "author": "蔚蓝档案",
+          "source": "蔚蓝档案",
+          "category": "c"
+        }
+      ],
+      "meta": {
+        "count": 1
+      }
+    },
+    {
+      "key": "weather",
+      "payload_key": "weather",
+      "title": "Weather",
+      "icon": "🌦️",
+      "items": [
+        {
+          "query": "London",
+          "label": "London, England, United Kingdom",
+          "resolved_name": "London",
+          "region": "England",
+          "country": "United Kingdom",
+          "latitude": 51.50853,
+          "longitude": -0.12574,
+          "timezone": "Europe/London",
+          "forecast_date": "2026-12-31",
+          "condition": "Partly cloudy",
+          "weather_code": 2,
+          "temperature_c": 6.6,
+          "apparent_temperature_c": 2.2,
+          "temp_max_c": 6.9,
+          "temp_min_c": 3.8,
+          "humidity_pct": 74,
+          "wind_speed_kmh": 18.4,
+          "precipitation_probability_pct": 37,
+          "is_day": false,
+          "sunrise": "2026-12-31T08:06",
+          "sunset": "2026-12-31T16:00",
+          "source": "Open-Meteo",
+          "source_url": "https://open-meteo.com/"
+        }
+      ],
+      "meta": {
+        "count": 1,
+        "city": "London"
+      }
+    },
+    {
+      "key": "us_stocks",
+      "payload_key": "us_stocks",
+      "title": "US Stocks",
+      "icon": "📈",
+      "items": [
+        {
+          "symbol": "HUT",
+          "name": "Hut 8",
+          "sector": "Compute Mining",
+          "sector_key": "compute_mining",
+          "benchmark_etfs": [
+            "WGMI",
+            "BTC-USD"
+          ],
+          "signal": "bearish",
+          "score": 34,
+          "confidence": "low",
+          "setup_type": "risk_watch",
+          "price": 51.53,
+          "previous_close": 53.35,
+          "premarket_change_pct": -3.41,
+          "change_5d_pct": -6.5,
+          "change_20d_pct": -17.82,
+          "volume_ratio": 0.87,
+          "relative_strength_pct": -3.26,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "8-K",
+          "summary": "Bearish/risk setup from -3.4% vs previous close, negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -3.4%.",
+            "5-day relative strength: -3.3 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Improves if price reclaims previous close and negative headlines are not confirmed."
+          ],
+          "risk_flags": [
+            "negative headline: Hut 8 Slides as Investors Reassess AI Build-Out Risks After Earlier Rally - Quiver Quantitative",
+            "negative headline: Hut 8 Stock Falls 7% Even as Bitcoin Rises While AI Data Center Debt Fears Shake Crypto Miners Turned Tech - International Business Times Australia"
+          ],
+          "sources": [
+            {
+              "title": "Hut 8 (HUT) Down 7.2%: GF Value $31.08 vs $53.35 - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmctMWlQWUNNTUF4MjVQX2lvQ19RUUt6WmJOM2ctR2p5Z3FEVWZ1Q2t2Vi1IRDVKTUJzLVhYOHJnLVNpeDRDeE9OOXE0X05vTlpwZC02Vlh4WDdSanp5UTVIa0p4S0o5cmJKR3lXVTU0U1JzSk9EZjQxaTFfOFp4a0tGSmE?oc=5",
+              "domain": "https://www.gurufocus.com",
+              "published_at": "2026-12-30T22:52:46+00:00",
+              "provider": "google_news_rss",
+              "source": "GuruFocus"
+            },
+            {
+              "title": "Hut 8 Slides as Investors Reassess AI Build-Out Risks After Earlier Rally - Quiver Quantitative",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVByRHZIMGduY0o5MDZYTzYyTHduXzV2T05LSEJwQ2FmUURfYUhrUzl0ejFVT2JSV3pTVDVIM1hteG5WUEY5NUtkMFhOQnNFY3BaSUhGQ1A5UENBal83dC1pdTRVWVdOVDJHV3FVZXpxZDNwMEF2Z0xob0RGUXlnN3R1dTlhZzVtM1E5ZWJzVVBSaVAtdHRWbXJwT2hPWUxPbmNSUk9KOHJxUQ?oc=5",
+              "domain": "https://www.quiverquant.com",
+              "published_at": "2026-12-30T21:19:00+00:00",
+              "provider": "google_news_rss",
+              "source": "Quiver Quantitative"
+            },
+            {
+              "title": "Hut 8 Stock Falls 7% Even as Bitcoin Rises While AI Data Center Debt Fears Shake Crypto Miners Turned Tech - International Business Times Australia",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rS05hV3p2YUpzbnJKTXI0TWJWNG91WklNcjJ3NG1HeFFRdXZpejQzU3VxeVI0MTVRbnQ1Rkc0LWlrQVFzRVItYmM5M3lQSHBFR3VTSkcwbi1oam1KRWFjTG1hTlVGdEh5NTNfRk1XdDJGNHFTaWRWSnJzTm9aUQ?oc=5",
+              "domain": "https://www.ibtimes.com.au",
+              "published_at": "2026-12-30T22:21:15+00:00",
+              "provider": "google_news_rss",
+              "source": "International Business Times Australia"
+            }
+          ],
+          "filings": [
+            {
+              "form": "8-K",
+              "filed_at": "2026-12-01",
+              "accession_number": "0001104659-26-133026",
+              "provider": "sec"
+            },
+            {
+              "form": "8-K",
+              "filed_at": "2026-11-30",
+              "accession_number": "0001104659-26-132818",
+              "provider": "sec"
+            },
+            {
+              "form": "SCHEDULE 13G/A",
+              "filed_at": "2026-11-16",
+              "accession_number": "0000919574-26-008120",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/hut",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=HUT&owner=exclude"
+        },
+        {
+          "symbol": "WULF",
+          "name": "TeraWulf",
+          "sector": "Compute Mining",
+          "sector_key": "compute_mining",
+          "benchmark_etfs": [
+            "WGMI",
+            "BTC-USD"
+          ],
+          "signal": "neutral",
+          "score": 37,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 9.56,
+          "previous_close": 9.79,
+          "premarket_change_pct": -2.35,
+          "change_5d_pct": -1.31,
+          "change_20d_pct": -23.22,
+          "volume_ratio": 1.16,
+          "relative_strength_pct": 1.93,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "8-K",
+          "summary": "Watchlist item from -2.4% vs previous close, negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -2.4%.",
+            "5-day relative strength: +1.9 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [
+            "negative headline: WULF Stock Drops On CEO Share Sale: But Prager Says ‘I Have Considerable Skin In The Game’ - TradingView"
+          ],
+          "sources": [
+            {
+              "title": "‘I Have Considerable Skin in the Game,’ Says TeraWulf CEO Paul Prager After Selling 500,000 Shares. The Stock Is Down 18% in a Month - The Globe and Mail",
+              "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxON1dVVS1tVFEwdklnYkNIS1p1RTVucU5wbThyQ2d5Q1l5OW4yMVo3dkVFUWFqTW5LUGE3Njg2SmdZX0xGM083SEl6VWdTYWdRdk5aUk42UHUtamFBSm02X1hvUzdkVnZMdGliaUxXRUdXeGJlTjNoRUhUQ1ZmWE43aXVqdEctdXNZWUpIOHZnbjlxczZ3OGloTjJHZF9JX2ZZZ0tEVjlsMmozZHRWUy16alNJNTBVWGFIZG1XRG1GbGZSSWxzeHZfNFJCTXVLaGR1MEZfT1hKRjNObTMwTEFDdkZ1bHZNdzZSU2hkM0V1cDhDNDNOZjBPMmxYNS1NRlNHSnJFTGlpSVJWaURQREFvdVI3aEd2RjNBdjJ2WUp6TFdqSkpUbW5aVGxVbmFhYlRmZnpWNVJn?oc=5",
+              "domain": "https://www.theglobeandmail.com",
+              "published_at": "2026-12-31T14:58:07+00:00",
+              "provider": "google_news_rss",
+              "source": "The Globe and Mail"
+            },
+            {
+              "title": "WULF Stock Drops On CEO Share Sale: But Prager Says ‘I Have Considerable Skin In The Game’ - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZVNkOXVOa2Fya19LT196MXBvbEVzWkt3X29hcmE5SzJFMnNra0xjQVVXSUpmNGFDcGtVRDFFR0pBb3pZUHZ1b0xGN3lmRU9MV2Y0VkUyR2VHYVZYNzlMSC03dElfQzl5bDZWaEFFMUZDS005d2Roand4Ykp4TXFYMEtwb1M1M1pHa05BZE5uVFVIcFRTMmFZRHFQeHVCa3piYnJwcmI3bGtNOGtCUGFIOGFUR2ZlaFdJTHExd0thanVUNVhKYXYxbTI3NUxwREx1dmVKeE9MUWFpWWJUVE5RNw?oc=5",
+              "domain": "https://fr.tradingview.com",
+              "published_at": "2026-12-30T22:06:56+00:00",
+              "provider": "google_news_rss",
+              "source": "TradingView"
+            },
+            {
+              "title": "Who Owns TeraWulf (WULF)? Vanguard Held 8.5% of the Shares - FourWeekMBA",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95WGYyMEQ4YmVSbXdmaUROcENkbmZ4eV8wWE9temF4REZhQ2Z6VWQzeU9QamRPVGx3eXg2MFAwbG1wSWNjZGFMNXVtLW9pbnRFU2JlYQ?oc=5",
+              "domain": "https://fourweekmba.com",
+              "published_at": "2026-12-30T19:58:49+00:00",
+              "provider": "google_news_rss",
+              "source": "FourWeekMBA"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-12-29",
+              "accession_number": "0001628280-26-081454",
+              "provider": "sec"
+            },
+            {
+              "form": "144",
+              "filed_at": "2026-12-29",
+              "accession_number": "0000950142-26-003382",
+              "provider": "sec"
+            },
+            {
+              "form": "8-K",
+              "filed_at": "2026-12-28",
+              "accession_number": "0001628280-26-081321",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/wulf",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=WULF&owner=exclude"
+        },
+        {
+          "symbol": "IREN",
+          "name": "IREN Ltd",
+          "sector": "Compute Mining",
+          "sector_key": "compute_mining",
+          "benchmark_etfs": [
+            "WGMI",
+            "BTC-USD"
+          ],
+          "signal": "neutral",
+          "score": 39,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 12.53,
+          "previous_close": 13.04,
+          "premarket_change_pct": -3.95,
+          "change_5d_pct": 5.67,
+          "change_20d_pct": -17.36,
+          "volume_ratio": 0.96,
+          "relative_strength_pct": 8.91,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "8-K",
+          "summary": "Watchlist item from -4.0% vs previous close, negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -4.0%.",
+            "5-day relative strength: +8.9 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [
+            "negative headline: IREN (IREN) Falls 7.7%, GF Score 73/100 - GuruFocus"
+          ],
+          "sources": [
+            {
+              "title": "IREN Stock Quote Price and Forecast - CNN",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdDVXV1JwY0tfU2Rwajd5dWdoUFNQYWUzbGhtTDlwWnFOMGI5Q3dMT2xkZUx1a1c3QzhsMmNfQUZQX1ozYWp5T3FkOGlBMDlf?oc=5",
+              "domain": "https://www.cnn.com",
+              "published_at": "2026-12-31T08:37:19+00:00",
+              "provider": "google_news_rss",
+              "source": "CNN"
+            },
+            {
+              "title": "What to Know About the M&A Rumors Impacting IREN Stock Today - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOblR5ZVV4eXp5VEItWHFoQWZncExkbzhIV19OVExyYVJ0LUJrNGxDcVdOYUQyUkNfT0hlMzRLdW11RGp6Zk1nX29fdGxMVzF6ODdzelJzQVRFREVydFNmdWhqSW52QUZpdTloTlBvWTIyTjlpY2Y1NW9kUlhYcVVpMzA5UG8xUkN0SXRDOFVnNHNKb0JkSGVpNg?oc=5",
+              "domain": "https://finance.yahoo.com",
+              "published_at": "2026-12-30T21:26:40+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "IREN (IREN) Falls 7.7%, GF Score 73/100 - GuruFocus",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lcHcxXzA4RzBjVGphYWhuaHhBLVp3Zjk0bGNlZDFieWpiUzlJTkI3cTZNV25KdVg3RGlCaTdvRkFBOE5MUlJBTllDNFpLYlFVNjRxQ24zdDJaNlFWVy1jSy02QXlWSHdFTkoyTWNxdS11OFlRb1VadkpZalM?oc=5",
+              "domain": "https://www.gurufocus.com",
+              "published_at": "2026-12-30T23:00:24+00:00",
+              "provider": "google_news_rss",
+              "source": "GuruFocus"
+            }
+          ],
+          "filings": [
+            {
+              "form": "8-K",
+              "filed_at": "2026-12-01",
+              "accession_number": "0001140361-26-046374",
+              "provider": "sec"
+            },
+            {
+              "form": "SCHEDULE 13G",
+              "filed_at": "2026-11-19",
+              "accession_number": "0001104659-26-130230",
+              "provider": "sec"
+            },
+            {
+              "form": "SCHEDULE 13G",
+              "filed_at": "2026-11-18",
+              "accession_number": "0001595888-26-000170",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/iren",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=IREN&owner=exclude"
+        },
+        {
+          "symbol": "CIFR",
+          "name": "Cipher Mining",
+          "sector": "Compute Mining",
+          "sector_key": "compute_mining",
+          "benchmark_etfs": [
+            "WGMI",
+            "BTC-USD"
+          ],
+          "signal": "neutral",
+          "score": 40,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 6.16,
+          "previous_close": 6.41,
+          "premarket_change_pct": -3.98,
+          "change_5d_pct": -3.61,
+          "change_20d_pct": -6.7,
+          "volume_ratio": 0.83,
+          "relative_strength_pct": -0.37,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "4",
+          "summary": "Watchlist item from -4.0% vs previous close, negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -4.0%.",
+            "5-day relative strength: -0.4 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Cipher Mining (NASDAQ:CIFR) Keeps Mostly Favorable Coverage As Ratings Are Reaffirmed - Kalkine Media",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLXlLUzQ0WXlrQ0Q4SkxpQlBzWkVZZzFoX1E0ZmR1YlhMOUV4RVVOQ1NfeVhyclVRVkoxNzRJcUxsaXY5aDN3Z3NuT1dkSkVRd3UwYlZ3Zi1GVWo1STZtSDFsa0dJV25BOHhkbi1qaDlSNS1hOGpnajJuSUgzZ2h1MmpNM01VVGN1b0lJYzlsSTM0Vzk0RzVSdl9Oa0RqWU1VdFhXUDVidzNoVlh5aEhiMmF6VzZKUVFmYkdvNlBHTm5rZXhiSEE?oc=5",
+              "domain": "https://kalkinemedia.com",
+              "published_at": "2026-12-31T16:04:00+00:00",
+              "provider": "google_news_rss",
+              "source": "Kalkine Media"
+            },
+            {
+              "title": "Why Is Cipher Digital Stock Falling on Wednesday? - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVV5TXJtdVRTamdFWTJiY2l3THBHMDU5Vkl4VGh3TG9HMTFmSk5LOWlZeVFvNXh4S0txNk1WdENPRGN4S3E5ZFVWejcyRFlxMHBJTWZUY3FweDNvbExvc1ZEb3FTUlphZXQwRE85akU1UnJiQVE2V2xXME1ibHl1ZkxEaW5zMGxnS0lXd04yQzBpcXZCN1pTemZraHRHMVQxcDFoTXpnUG15Tk0zc0E?oc=5",
+              "domain": "https://www.benzinga.com",
+              "published_at": "2026-12-30T17:39:17+00:00",
+              "provider": "google_news_rss",
+              "source": "Benzinga"
+            },
+            {
+              "title": "AI Infrastructure Stocks in 2027: Which Companies Could Double Their Revenue? - Coinpaper",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXZYeDdEVlE3eGl6VXY5c0VaZ0hDcUFjNEZ6bXpDMjJQT2Rna3NJTGZzdl93aWtRaVljeGhLOFY2bDVlUjhKU2NTRTE3aWdmWEZ4dE8zU3BGM3ViZGJoaGhVUnFSbTRxc0dxV3luNGtsalNJT2ZBTmtWLUFwdkZoemNYbGtOSExBTnZlUDBxMjkzaDlGdFNOT1hONnpUSE9TWWVQbmxB?oc=5",
+              "domain": "https://coinpaper.com",
+              "published_at": "2026-12-31T01:46:07+00:00",
+              "provider": "google_news_rss",
+              "source": "Coinpaper"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-12-28",
+              "accession_number": "0001299581-26-000009",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-12-23",
+              "accession_number": "0001887616-26-000028",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-12-23",
+              "accession_number": "0001887627-26-000016",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/cifr",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=CIFR&owner=exclude"
+        },
+        {
+          "symbol": "INTC",
+          "name": "Intel",
+          "sector": "Foundry",
+          "sector_key": "foundry",
+          "benchmark_etfs": [
+            "SMH",
+            "SOXX"
+          ],
+          "signal": "neutral",
+          "score": 42,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 55.42,
+          "previous_close": 56.57,
+          "premarket_change_pct": -2.02,
+          "change_5d_pct": -0.53,
+          "change_20d_pct": -9.55,
+          "volume_ratio": 0.63,
+          "relative_strength_pct": 1.22,
+          "sector_trend": "negative",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "13F-HR, 4",
+          "summary": "Watchlist item from -2.0% vs previous close, negative sector tape, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -2.0%.",
+            "5-day relative strength: +1.2 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [
+            "negative headline: INTC Shareholder Alert: Intel Corporation Securities Class Action Lawsuit - Investors Should Contact SueWallSt - Morningstar"
+          ],
+          "sources": [
+            {
+              "title": "Intel Corporation (INTC) stock price, news, quote and history - Yahoo Finance Singapore",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95MGptU21XWDZrTzRVekxEZzEtVkFPeGQyNEQtWWt2cG8wV1VJa2hUY0RzTE1lN3lmYk5tTzd6eVFibUw5R050OUZYYzNicVE3Z0E?oc=5",
+              "domain": "https://sg.finance.yahoo.com",
+              "published_at": "2026-12-31T15:27:06+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance Singapore"
+            },
+            {
+              "title": "INTC Shareholder Alert: Intel Corporation Securities Class Action Lawsuit - Investors Should Contact SueWallSt - Morningstar",
+              "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUGw4aEFnS0lXeVhzanZ4b2pwQWV2RTFhN2hEUno0cFFKeHNTUTlEWTVWQWR6Q1A5QmFLWlJEektQc2Fld1BJTGVrOW9ycEtxVWtzXzdRdkpBbE5Kb05XUW00MWlzdEQ4YkVmaHc3alREYUFBcnBxb2NhYUllUE9zcjBOcUlJemhsajVPRUQ5SktKWWNRdE1zMDZIRTVIdVlPRG5HeGtkbDM5aVBZdngxdjZDT2p0Zmx0THJ5ZF9RVWt2QWc5MTNUZEV1UHRTT1ZQZjJreWZ2YW9laUJZa2I4b0k3RGJvcS1uS3cxc01LNi1xZE1zMWtnVEc5VV8?oc=5",
+              "domain": "https://www.morningstar.com",
+              "published_at": "2026-12-31T15:09:00+00:00",
+              "provider": "google_news_rss",
+              "source": "Morningstar"
+            },
+            {
+              "title": "Server Supply, Not PCs, Could Lift Intel Stock - Trefis",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWndES3dpYzUxZlVkZWliTEZGQzRZMXVFNzhhTVdUSXIteG4xRzM2ZVV4VXQzQ1RuaVVscy1OcUhUY2F5YmxHSkFwMGNrX21MdGp5Tnh4d1htUlZqN3ROUFpadVpsVjRZM0V3NHdCWEIxWnItb2E4SUJwT2lsc3VVTHE1aXRBNWlPNHFmb1RzY0ZkUE04RElIMTRnaVJrcjE4NFo5X2VpZl8?oc=5",
+              "domain": "https://www.trefis.com",
+              "published_at": "2026-12-31T11:58:27+00:00",
+              "provider": "google_news_rss",
+              "source": "Trefis"
+            }
+          ],
+          "filings": [
+            {
+              "form": "13F-HR",
+              "filed_at": "2026-11-16",
+              "accession_number": "0000050863-26-000197",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-04",
+              "accession_number": "0000050863-26-000195",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-02",
+              "accession_number": "0000050863-26-000194",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/intc",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=INTC&owner=exclude"
+        },
+        {
+          "symbol": "AMZN",
+          "name": "Amazon",
+          "sector": "Hyperscale Cloud",
+          "sector_key": "hyperscale_cloud",
+          "benchmark_etfs": [
+            "QQQ",
+            "IGV",
+            "XLK"
+          ],
+          "signal": "neutral",
+          "score": 55,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 268.0,
+          "previous_close": 271.84,
+          "premarket_change_pct": -1.41,
+          "change_5d_pct": -0.36,
+          "change_20d_pct": 3.57,
+          "volume_ratio": 0.66,
+          "relative_strength_pct": -1.16,
+          "sector_trend": "flat",
+          "news_sentiment": "positive",
+          "news_count": 3,
+          "earnings_status": "8-K",
+          "summary": "Watchlist item from -1.4% vs previous close, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -1.4%.",
+            "5-day relative strength: -1.2 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Amazon (AMZN) Stock Could Trade At A Discount To Cash Flow - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVEV2ck4tdmdtRWFfOXFJX0NuQzRvYTRaWGFieXVDQ2FCQ0laQ1plMURlcFhOSHlmdFh4R3RsOHdqRHBzdVd1dnZ1U0lqb2lWMVowMjVHU2trU0ZoS3dQRFdIRFdDWFRKRXFUVjhzVlpZRmNVS2hyR1RhT1FNTWo3MEJOMVA2Rm55VF9aT2ZVdVJuMENNX2tRSFFn?oc=5",
+              "domain": "https://finance.yahoo.com",
+              "published_at": "2026-12-31T12:10:19+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Amazon: AI And Satellite Struggles Persist, Backlog And Commerce Save The Day (AMZN) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV1JhS3RuVXVJWkIyMjg4MDVDeFVLUWo5VnBfMTVJUDVqSTZxbTJhY0pCV3hCZGFtTDR5SGl2Y1FqOTdvOEZXVlBiTE4wRUlqU3AzU0VvaTM5UzJJM0NCZFFKNmlrclBwLUZUaF8tTVlUZGwwclV5Rkg2TEdyM1lVb1RENGpra2Zna3VZcEFvUU94MkFReF9OVnYySkhfVmMxMExqS1FzSnYxVC1rUlI4OHV1WWE1SGM?oc=5",
+              "domain": "https://seekingalpha.com",
+              "published_at": "2026-12-31T14:08:39+00:00",
+              "provider": "google_news_rss",
+              "source": "Seeking Alpha"
+            },
+            {
+              "title": "Amazon Is the Only Hyperscaler Beating the Nasdaq-100 in 2026. Here’s Why. - Barchart.com",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaU0tMXZwQXU5WXVrY3JLN1NLRnNQdzhSOGxDb0pjLTdqNW1yWE5teXBQSXhrYmduWWhXc0xfZ3JGWW9SNWxLQTNBbTNyZDd4emI0RVRBR1hKVVhndDZXeWFESldZbXZBZWgySTFZN083aDNkbUJ1Y2tNZHJGZW9zMllCYUo1XzJaUEtod09ZNS1VNnhEZ0JWNE14LWJ5VFJKNGNQOFZUbVdtOG9qS2tWMEc0TFkyZw?oc=5",
+              "domain": "https://www.barchart.com",
+              "published_at": "2026-12-31T17:16:48+00:00",
+              "provider": "google_news_rss",
+              "source": "Barchart.com"
+            }
+          ],
+          "filings": [
+            {
+              "form": "8-K",
+              "filed_at": "2026-12-04",
+              "accession_number": "0001104659-26-134848",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-12-03",
+              "accession_number": "0001018724-26-000060",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-24",
+              "accession_number": "0001374545-26-000012",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/amzn",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=AMZN&owner=exclude"
+        },
+        {
+          "symbol": "CRDO",
+          "name": "Credo Technology",
+          "sector": "Networking Equipment",
+          "sector_key": "networking_equipment",
+          "benchmark_etfs": [
+            "IGN",
+            "XLK"
+          ],
+          "signal": "neutral",
+          "score": 45,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 86.88,
+          "previous_close": 88.23,
+          "premarket_change_pct": -1.53,
+          "change_5d_pct": -5.44,
+          "change_20d_pct": -24.6,
+          "volume_ratio": 0.6,
+          "relative_strength_pct": -5.75,
+          "sector_trend": "flat",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "3, 4",
+          "summary": "Watchlist item from -1.5% vs previous close, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -1.5%.",
+            "5-day relative strength: -5.8 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Why Is Credo Technology Group (CRDO) Down 21.9% Since Last Earnings Report? - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHRPcllOWHp0ZVl6eTFTWW5lR0tpLUx6X2VfQk9ldk5lX3kxN0tuMUU2dTNLR2EwOVk2VHByTGFCdE5aQUp3cGtWSGVPOHJBZ25BY0ZBQmhPT0tGRGhhNkowYTRNdEVKaFJWT0sxSU9Yb3NleUZnV0JrQnJqOGhrSG1XbndWbEIyV2h1N1p0YnNpMDJyMDNKTEZvOVQ?oc=5",
+              "domain": "https://finance.yahoo.com",
+              "published_at": "2026-12-31T15:30:03+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Credo Technology (NASDAQ:CRDO) Retreats As AI Networking Chips Come Under Fire - Kalkine Media",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTURwRm5zSkx1RG1qRTVWczdkNFJIX0ozOEVhZW5uaFpETVAtdGt1Mm8tQmhOWTQ2VmJGM3M5VXdpUThTOXBfVEdnV09GalFUSF95WXJjR0NsU0xQVHVYS1VHekxlbVYxOXFrTGtlZy1HRmRiYlVvOFpZSklWWEJtNG1kSU93YWNGaVlTMDBiU0p3WnVPc2tWYTNod1JaV0lteWlLX0phMEo2cDBta0pVZ0V2WnZ0TTlaYmJIQWtlNERfclRnOXpLX09KeThSVU0?oc=5",
+              "domain": "https://kalkinemedia.com",
+              "published_at": "2026-12-30T19:22:00+00:00",
+              "provider": "google_news_rss",
+              "source": "Kalkine Media"
+            },
+            {
+              "title": "Analyst data reveals Wall Street’s top consensus chip stock buys for 2027 - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNXBrYWRjaW91ZUZVU1hLb3FwaFNGSjZoOWp3QlM0TU9YSVZ2NGVYRWM1WG5EZnlIdTBLVkpaUDk3OXVaYkhybTF3aHhmZnVpcWNPX0NpeXpBVUU4WGg5Q3FKaW1KeFozQ0RJX1FvNU1YMmFEMXV5MXE2Q0dvMjlHbUxNLUtkeGNxS1ByckY4WVRKSlJldWdsY2VNd1pvOERoZm9mc0Z6MGxhclpOaW0xeXBieURCNFo0OWxOZmRhZVRubDhmSkdPRlJkd2lqR1E?oc=5",
+              "domain": "https://www.investing.com",
+              "published_at": "2026-12-31T12:08:05+00:00",
+              "provider": "google_news_rss",
+              "source": "Investing.com"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-12-29",
+              "accession_number": "0001628280-26-081452",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-12-28",
+              "accession_number": "0001628280-26-081315",
+              "provider": "sec"
+            },
+            {
+              "form": "3",
+              "filed_at": "2026-12-23",
+              "accession_number": "0001628280-26-081149",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/crdo",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=CRDO&owner=exclude"
+        },
+        {
+          "symbol": "VRT",
+          "name": "Vertiv Holdings",
+          "sector": "Servers and Thermal Management",
+          "sector_key": "servers_thermal",
+          "benchmark_etfs": [
+            "SMH",
+            "XLK"
+          ],
+          "signal": "neutral",
+          "score": 55,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 175.03,
+          "previous_close": 180.58,
+          "premarket_change_pct": -3.07,
+          "change_5d_pct": -0.62,
+          "change_20d_pct": -10.89,
+          "volume_ratio": 0.67,
+          "relative_strength_pct": -0.02,
+          "sector_trend": "flat",
+          "news_sentiment": "positive",
+          "news_count": 3,
+          "earnings_status": "144, 4",
+          "summary": "Watchlist item from -3.1% vs previous close, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -3.1%.",
+            "5-day relative strength: -0.0 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Vertiv Holdings, LLC (VRT) Stock Forecasts - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWXJxbENmeVRJZVdMaWVjNXlRcDFBOGlmWkdFd25sQ29UaFpIdkJNNDU3SVlaS1hRSWpLSHJZRF83b3Q4eHl5LTZIMmVzRGRFUzdNNnY0ZklaSENRMk5hSnJtVVoxUE5vX2VzZEFaVzVrLUZKQW1KNDgzYXBaS1FFSVRQNXFSNm42alduRjBxVQ?oc=5",
+              "domain": "https://finance.yahoo.com",
+              "published_at": "2026-12-31T02:10:50+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "VRT Gains From Strong Operating Margin Growth: Can It Beat APH & TER? - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzBRdGpZcGNOaGtsWWxXLVFwOGNzN2M1SHVNTUpGdWNoWGRvVjYyUUNVeDN5NTVxVmZsdjdMYnozdERXVXA1YUxrM1J5dTZsaV9HQlNucmxLNGN5Z1RWdGo5azNMc2VsTEd6c0xaLURuY0hqeDhwVTc2cHpVNzdWc3IwY0NyaXltb2JmX0JZZ09CLUFHT0UtbldvdWprMGZQZDVWVm0wNnVMdmRWcDNVdnZPaU1FS1JfbktlSTlB?oc=5",
+              "domain": "https://www.tradingview.com",
+              "published_at": "2026-12-31T14:06:00+00:00",
+              "provider": "google_news_rss",
+              "source": "TradingView"
+            },
+            {
+              "title": "How Raised Guidance At Vertiv Holdings Co (VRT) Has Changed Its Investment Story - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS1RkNFluNHV2T09KTWUtT2U4bzl1VWhwWmpQdnN1TlNpakMyamVsWEpfTmNMNzVTOEVoT3FGUGpoMzYxOHhzeU83eVpjd0o4OGVGT1FrRmM3YzNyRUJBdkJYR0IzR0U4U0txSGVObHNTcGpsdXFPVUktMVpabk16ekNvTFVMMEx0VVVNRWlCSS1wMXk4YWhLdWEyMWhZci1pNjI0eGR0Vm0weENOU0dPa1pIQ2FBdmk0QUNQNWg4WTA4TU1vMjU1ekpXVkRETXFKQnY2eFpn0gHbAUFVX3lxTE85X3NGYzY0VE9UZXRDY3lCYkRmQlZRVlVyWG1SN0FGdGF3ckt1SWJnMlpzUFRMR1FNUWZETVhCenVzOENNZm1MVXd3eEx1blQ2UUdwdThYN0JFZE4yNDk3RTNUOG85NW1tYmpvLTZUMk5DZzdMa3lEY0dTR0VFVGJOcDdnWGpIRUdOUGZ5X09VMElydDJZUTZFc1lsdl9MM0toQWpVUUJ4LTM2ZGNhT0c3bjJ4QVRKbnlQOWp3Vlg1bGpZRTJ1ai1jZ2hIYVRCY2R3bnptdFFCVFpoVQ?oc=5",
+              "domain": "https://simplywall.st",
+              "published_at": "2026-12-31T07:09:36+00:00",
+              "provider": "google_news_rss",
+              "source": "Simply Wall St"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-12-28",
+              "accession_number": "0000950142-26-003362",
+              "provider": "sec"
+            },
+            {
+              "form": "144",
+              "filed_at": "2026-12-23",
+              "accession_number": "0001950047-26-012632",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-12-18",
+              "accession_number": "0001628280-26-080445",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/vrt",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=VRT&owner=exclude"
+        },
+        {
+          "symbol": "ANET",
+          "name": "Arista Networks",
+          "sector": "Networking Equipment",
+          "sector_key": "networking_equipment",
+          "benchmark_etfs": [
+            "IGN",
+            "XLK"
+          ],
+          "signal": "neutral",
+          "score": 54,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 227.36,
+          "previous_close": 233.24,
+          "premarket_change_pct": -2.52,
+          "change_5d_pct": 3.07,
+          "change_20d_pct": 19.18,
+          "volume_ratio": 0.57,
+          "relative_strength_pct": 2.76,
+          "sector_trend": "flat",
+          "news_sentiment": "mixed",
+          "news_count": 3,
+          "earnings_status": "4",
+          "summary": "Watchlist item from -2.5% vs previous close, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -2.5%.",
+            "5-day relative strength: +2.8 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "The Highest-Rated Data Center Stock for 2027 Might Surprise You - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTNzaHcteC13cnlqUGdLN3hrYzI2OGtCdXBoc3NDSEJNamtIZmc1ZEY0RGJ0eFZBd1VKYVVVSkthTTl6dHNqbWNiaEdQZlA2Sk5DQUFMMkpraWY0WTl2aWFYUW56Vl9LYUdLVEw4b3EwRjhTcUgtU0IxaXB1SmJtWUxWSWotTlN3Rml6eGxXNkxNTkpLUzBB?oc=5",
+              "domain": "https://finance.yahoo.com",
+              "published_at": "2026-12-30T21:08:28+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "RPG, SMCI, ANET, TKO: Large Outflows Detected at ETF - Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVIxTGZnTVV1amRWMDRqWm5pNVNxMzNNUTdyc0RTM1RucjZMNkQ3ejVqUUlhNFRvTjFKWFg1YWtyeS1LY3F2cFI3WHJhZEVyRFR5ckppZ0FlNkhCMEFQbkFEbUpDWG1ab0YwZmhHaGhpOTZLMzhzc3ZydVlubWxzakZ6QQ?oc=5",
+              "domain": "https://www.nasdaq.com",
+              "published_at": "2026-12-31T16:12:00+00:00",
+              "provider": "google_news_rss",
+              "source": "Nasdaq"
+            },
+            {
+              "title": "AppLovin, Okta Among The Dozen Hot Stocks Joining IBD Watchlists - Investor's Business Daily",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSm5sd3lKV0N3TXhUMUR0VndWX18zNXdIUW4xNk1sUUt4MlpISm1yOWpCcHBQZmtBMi16Q1R6RWRlLUZUcWl4ZlpKc3U1YmlrbkczNU1lbkJhVWFETTVYNGZhWDktWlpFdGZxekdhNFFUeS1KY0pBbUp0QjA2R0hSZW42emZsMnlsdlphUEt0ZXl0djhUWGRyc1ZadWFWY2diaFNpN1FzVQ?oc=5",
+              "domain": "https://www.investors.com",
+              "published_at": "2026-12-30T23:30:00+00:00",
+              "provider": "google_news_rss",
+              "source": "Investor's Business Daily"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-12-23",
+              "accession_number": "0001596532-26-000342",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-12-23",
+              "accession_number": "0001596532-26-000341",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-12-21",
+              "accession_number": "0001596532-26-000338",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/anet",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=ANET&owner=exclude"
+        },
+        {
+          "symbol": "DELL",
+          "name": "Dell Technologies",
+          "sector": "Servers and Thermal Management",
+          "sector_key": "servers_thermal",
+          "benchmark_etfs": [
+            "SMH",
+            "XLK"
+          ],
+          "signal": "neutral",
+          "score": 54,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 355.5,
+          "previous_close": 359.36,
+          "premarket_change_pct": -1.07,
+          "change_5d_pct": 3.05,
+          "change_20d_pct": 1.8,
+          "volume_ratio": 0.51,
+          "relative_strength_pct": 3.65,
+          "sector_trend": "flat",
+          "news_sentiment": "positive",
+          "news_count": 3,
+          "earnings_status": "144, 4",
+          "summary": "Watchlist item from -1.1% vs previous close, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -1.1%.",
+            "5-day relative strength: +3.6 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Is Dell Stock A Real Bargain After Its Drop? - Trefis",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnJ0elBVLWRybGc4SWROR25CRVhDemFlMGQtX016SnpiYmlVWkhuYmswVnNqazFjNWtjYjU4OVVJNjEtOVhWOHU0SEdpZ1d2Q19vbTR3WTV3M29tLThISU44WVpzYXotbWliSk1DSXN0ejhod05kMHBPN1V4Q0lra202VEJkN2t6YkF6M29kT0VUcWFxS0U1U192ckNPazVublFoeVkzZw?oc=5",
+              "domain": "https://www.trefis.com",
+              "published_at": "2026-12-31T10:07:56+00:00",
+              "provider": "google_news_rss",
+              "source": "Trefis"
+            },
+            {
+              "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027? - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa0lRc09vY2diWjhnODFWNi1MMV9NUW5Rd1gwZTI4eWNwR0ZvNnhpZEFiRWxHUmtEMU5JYzhKTUJEeWFvUHNBbDkweWdxZTFUcXRseUpvOGNBZC15WnBhS1otNWNvS29zdWlnR0YtTm9lSW54NXFwbHp0cXByVGp3NmVGME1sV1FqcERqX01uMER2V0JSTE04bEZWNnRzMzlxV2I3c0JGcXBQNjl6MlFHTmhtQWZkRkYxSXY2OXRBT1h0M0l1NjQ4TQ?oc=5",
+              "domain": "https://www.fool.com",
+              "published_at": "2026-12-31T01:00:00+00:00",
+              "provider": "google_news_rss",
+              "source": "The Motley Fool"
+            },
+            {
+              "title": "Is Dell Technologies (DELL) Fully Valued Following Strong Results And AI Backlog Growth? - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2M2ZWotS3pKdEhKM0E0LWg3S203VUN3SERJSVVBM2JFazg4Wnk4OFNpSFVhMi1xc2ROWGhMX2NQQ0ZQLVliQTlOUkllWjJtcVZHc1h1Tk42cWQzUUFBd01GZWZ4aTJyODNHckN4b2RXOF9lUjNTQ2ZvWlphdng4NVVfSnRlXzRRUGJsdDBUT1E1Ul9GSXFzZUI4QVRxNjgwWnc?oc=5",
+              "domain": "https://finance.yahoo.com",
+              "published_at": "2026-12-30T20:07:27+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-12-23",
+              "accession_number": "0001662205-26-000028",
+              "provider": "sec"
+            },
+            {
+              "form": "144",
+              "filed_at": "2026-12-22",
+              "accession_number": "0001959173-26-008959",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-12-21",
+              "accession_number": "0001215588-26-000006",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/dell",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=DELL&owner=exclude"
+        },
+        {
+          "symbol": "EOSE",
+          "name": "Eos Energy",
+          "sector": "Battery and Energy Storage",
+          "sector_key": "battery_storage",
+          "benchmark_etfs": [
+            "ICLN",
+            "XLU"
+          ],
+          "signal": "neutral",
+          "score": 54,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 1.57,
+          "previous_close": 1.67,
+          "premarket_change_pct": -5.99,
+          "change_5d_pct": 27.48,
+          "change_20d_pct": -6.7,
+          "volume_ratio": 1.11,
+          "relative_strength_pct": 27.89,
+          "sector_trend": "flat",
+          "news_sentiment": "positive",
+          "news_count": 3,
+          "earnings_status": "144, 4",
+          "summary": "Watchlist item from -6.0% vs previous close, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -6.0%.",
+            "5-day relative strength: +27.9 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Eos Energy Enterprises (NASDAQ:EOSE) Stock Price Down 6.5% - Time to Sell? - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX01xN3AzUnlCdTFjNGZlcVdIcVhtNFZtMGZ3MmlnYjhiTFV6LWstbl9yRzRaVXNMTHVzbENVdW5rTEdHWU1pdnIwc1NsQ3RmSFluTElHdE40Um54SmRXaTFCdDFXOHJrb296TUhrVUZ1MjBSbXNOY0kxdjZjNjZJU1czanJ6WlliRENJRVIybzB4akswR2xtQ1JoNktYbHkxTmdtTDN3cG9NMjg2RHFnaGk2dVZhQnJ0dFl6b3dKV0oxOV8wSXc?oc=5",
+              "domain": "https://www.marketbeat.com",
+              "published_at": "2026-12-30T18:52:12+00:00",
+              "provider": "google_news_rss",
+              "source": "MarketBeat"
+            },
+            {
+              "title": "Eos Energy Options Spot-On: On December 30th, 54,828 Contracts Were Traded, With 1.72 Million Open Interest - Moomoo",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQUUxQkhicEdCYWdYZ0MzaGtqTjR4c0M4YWtqa3pXRVljdExTdGRrN0pOWEkwckljVEVvQ2lfMTZrTUxOMEZ1a0o5Wk9lTG5zRmtwV0pSbkx5ZXdqb05lMVNQeWEzdGtLZ1BFYm1mUXAzV1dGLXc4TmxPVEplSWhmblVMUEV6d2I1T29FOTB4bXk0bVp1MWlUNFd0UmFRWGM5MlV1TzJB?oc=5",
+              "domain": "https://www.moomoo.com",
+              "published_at": "2026-12-30T21:57:51+00:00",
+              "provider": "google_news_rss",
+              "source": "Moomoo"
+            },
+            {
+              "title": "SPY, QQQ, DIA Slip As Santa Claus Rally Hopes Fade, But This Asian Market Has Bucked The Global Sell-Off Trend - Stocktwits",
+              "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV09EYVpGVDdTenkxTDhWSG40bXQzNXc5XzdHUXE4VWd4NHVnRWpZcV9BM3pfLUd3ekI1R2lSZ25WcEZMdnBoRGxMWjgxRUx2VTA0emFPQ0lJME5jcktSM3FHV19xYUJBMk9hZnNuaGRPenFBamlkZzVYUW5zWGY3MjBWMGpSdlZGRVdFdnhWaHpELTdYeHVMRmJCUjdLTXBlWm9HU2ZraUZzNUw3UWhkSVNqQndBNXZVYWNhTWxIb0VMUFA0NVN6cUFadVF3LXg0eXZvWGRBNlpuOGhfOUFJYzg2RG9LZVlQX2prbE5Wb0hXMHBsMjRFWkpnbw?oc=5",
+              "domain": "https://stocktwits.com",
+              "published_at": "2026-12-30T23:34:36+00:00",
+              "provider": "google_news_rss",
+              "source": "Stocktwits"
+            }
+          ],
+          "filings": [
+            {
+              "form": "4",
+              "filed_at": "2026-12-03",
+              "accession_number": "0001628280-26-077135",
+              "provider": "sec"
+            },
+            {
+              "form": "144",
+              "filed_at": "2026-12-03",
+              "accession_number": "0001969223-26-001249",
+              "provider": "sec"
+            },
+            {
+              "form": "4",
+              "filed_at": "2026-11-24",
+              "accession_number": "0001628280-26-075620",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/eose",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=EOSE&owner=exclude"
+        },
+        {
+          "symbol": "FLEX",
+          "name": "Flex Ltd",
+          "sector": "Manufacturing",
+          "sector_key": "manufacturing",
+          "benchmark_etfs": [
+            "XLI",
+            "SMH"
+          ],
+          "signal": "neutral",
+          "score": 54,
+          "confidence": "low",
+          "setup_type": "news_watch",
+          "price": 83.92,
+          "previous_close": 85.99,
+          "premarket_change_pct": -2.41,
+          "change_5d_pct": 1.73,
+          "change_20d_pct": 6.3,
+          "volume_ratio": 1.04,
+          "relative_strength_pct": 2.05,
+          "sector_trend": "flat",
+          "news_sentiment": "positive",
+          "news_count": 3,
+          "earnings_status": "8-K",
+          "summary": "Watchlist item from -2.4% vs previous close, 3 recent headline(s).",
+          "drivers": [
+            "Move vs previous close: -2.4%.",
+            "5-day relative strength: +2.0 pts.",
+            "3 recent headline(s) in the news window."
+          ],
+          "invalidation": [
+            "Needs fresh price/news confirmation before becoming an actionable setup."
+          ],
+          "risk_flags": [],
+          "sources": [
+            {
+              "title": "Flex Ltd. (FLEXV) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XMFBtRmJITWJNN2RZTFM3aFlXU0hJN3lqN1U3SE5iRUlUQkowa2VpSzlxdEk0aW12OWVZaHV2dWN2VUJ5dC1rQ0QzN1YwN1pYUWt3?oc=5",
+              "domain": "https://ca.finance.yahoo.com",
+              "published_at": "2026-12-31T10:50:43+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo! Finance Canada"
+            },
+            {
+              "title": "Flex (NASDAQ:FLEX) Stock Moved Down to Hold by Zacks Research - MarketBeat",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaExET0FucjBnRTg1VUIyWDdFLXZOcjdrdEZObU15ZUJqNW5Udm9hSGZIQmw5cU4tb0U4UE9hakJHZGpCOGR0eXU2Zjk4SEh6OTROVDRyTGxvRVhKcG0xR2lFWG1ib1hSQXB1QnRJR0haelVqTUxlVkpOUWR6M1JWelFtTkZ1UVJvVWh1YkY2dG05VXYzZ29Oc0VIam01V2ZTeU1xSXNISTJELUVHbmtKUnVTRGlON2hDbllzUE13?oc=5",
+              "domain": "https://www.marketbeat.com",
+              "published_at": "2026-12-31T12:34:08+00:00",
+              "provider": "google_news_rss",
+              "source": "MarketBeat"
+            },
+            {
+              "title": "TTM Technologies, Inc. (TTMI) stock price, news, quote and history - Yahoo Finance UK",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBWEZSRllHMGIxMjM2cjI5ZlJjSEZqUnVnaTk0RzJ1S3hZWFVrR2lvUzhfSnZNVTF2TkR2WTRaV1Btd0R0QlFDUDJiODFNU00tdVE?oc=5",
+              "domain": "https://uk.finance.yahoo.com",
+              "published_at": "2026-12-31T08:02:19+00:00",
+              "provider": "google_news_rss",
+              "source": "Yahoo Finance UK"
+            }
+          ],
+          "filings": [
+            {
+              "form": "8-K",
+              "filed_at": "2026-12-29",
+              "accession_number": "0001104659-26-141180",
+              "provider": "sec"
+            },
+            {
+              "form": "8-K",
+              "filed_at": "2026-12-18",
+              "accession_number": "0001193125-26-502212",
+              "provider": "sec"
+            },
+            {
+              "form": "8-K",
+              "filed_at": "2026-12-16",
+              "accession_number": "0000866374-26-000054",
+              "provider": "sec"
+            }
+          ],
+          "data_quality": {
+            "quote": "delayed_fallback",
+            "news": "fresh",
+            "financials": "fresh"
+          },
+          "source_url": "https://www.nasdaq.com/market-activity/stocks/flex",
+          "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=FLEX&owner=exclude"
+        }
+      ],
+      "meta": {
+        "count": 12,
+        "market_date": "2026-12-31",
+        "market_status": "premarket",
+        "skip_reason": "",
+        "provider_coverage": {
+          "quotes": {
+            "provider": "yahoo",
+            "order": [
+              "yahoo",
+              "nasdaq"
+            ],
+            "providers": {
+              "nasdaq": 24
+            },
+            "ok": 24,
+            "total": 24
+          },
+          "news": {
+            "provider": "gdelt",
+            "order": [
+              "gdelt",
+              "google_news_rss"
+            ],
+            "providers": {
+              "google_news_rss": 23
+            },
+            "ok": 23,
+            "total": 24
+          },
+          "filings": {
+            "provider": "sec",
+            "order": [
+              "sec",
+              "sec_company_page"
+            ],
+            "providers": {
+              "sec": 24
+            },
+            "ok": 24,
+            "fallback_ok": 24,
+            "total": 24,
+            "requires_env": "SEC_USER_AGENT or LINNET_SEC_USER_AGENT"
+          }
+        },
+        "invalid_symbols": [],
+        "sector_overview": [
+          {
+            "sector_key": "compute_mining",
+            "sector": "Compute Mining",
+            "signal": "neutral",
+            "avg_score": 38,
+            "avg_change_5d_pct": -1.44,
+            "avg_relative_strength_pct": 1.8,
+            "sector_trend": "negative",
+            "counts": {
+              "bullish": 0,
+              "bearish": 1,
+              "neutral": 3
+            },
+            "top_symbol": "HUT",
+            "top_signal": "bearish",
+            "top_score": 34,
+            "stock_count": 4
+          },
+          {
+            "sector_key": "foundry",
+            "sector": "Foundry",
+            "signal": "neutral",
+            "avg_score": 44,
+            "avg_change_5d_pct": -1.09,
+            "avg_relative_strength_pct": 0.66,
+            "sector_trend": "negative",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 2
+            },
+            "top_symbol": "INTC",
+            "top_signal": "neutral",
+            "top_score": 42,
+            "stock_count": 2
+          },
+          {
+            "sector_key": "servers_thermal",
+            "sector": "Servers and Thermal Management",
+            "signal": "neutral",
+            "avg_score": 54,
+            "avg_change_5d_pct": 1.21,
+            "avg_relative_strength_pct": 1.81,
+            "sector_trend": "flat",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 2
+            },
+            "top_symbol": "VRT",
+            "top_signal": "neutral",
+            "top_score": 55,
+            "stock_count": 2
+          },
+          {
+            "sector_key": "hyperscale_cloud",
+            "sector": "Hyperscale Cloud",
+            "signal": "neutral",
+            "avg_score": 53,
+            "avg_change_5d_pct": -1.57,
+            "avg_relative_strength_pct": -2.38,
+            "sector_trend": "flat",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 4
+            },
+            "top_symbol": "AMZN",
+            "top_signal": "neutral",
+            "top_score": 55,
+            "stock_count": 4
+          },
+          {
+            "sector_key": "battery_storage",
+            "sector": "Battery and Energy Storage",
+            "signal": "neutral",
+            "avg_score": 49,
+            "avg_change_5d_pct": 9.72,
+            "avg_relative_strength_pct": 10.13,
+            "sector_trend": "flat",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 3
+            },
+            "top_symbol": "EOSE",
+            "top_signal": "neutral",
+            "top_score": 54,
+            "stock_count": 3
+          },
+          {
+            "sector_key": "manufacturing",
+            "sector": "Manufacturing",
+            "signal": "neutral",
+            "avg_score": 49,
+            "avg_change_5d_pct": -1.5,
+            "avg_relative_strength_pct": -1.18,
+            "sector_trend": "flat",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 4
+            },
+            "top_symbol": "FLEX",
+            "top_signal": "neutral",
+            "top_score": 54,
+            "stock_count": 4
+          },
+          {
+            "sector_key": "energy_infrastructure",
+            "sector": "Energy Infrastructure",
+            "signal": "neutral",
+            "avg_score": 50,
+            "avg_change_5d_pct": -3.87,
+            "avg_relative_strength_pct": -4.76,
+            "sector_trend": "flat",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 1
+            },
+            "top_symbol": "VST",
+            "top_signal": "neutral",
+            "top_score": 50,
+            "stock_count": 1
+          },
+          {
+            "sector_key": "networking_equipment",
+            "sector": "Networking Equipment",
+            "signal": "neutral",
+            "avg_score": 50,
+            "avg_change_5d_pct": -1.51,
+            "avg_relative_strength_pct": -1.82,
+            "sector_trend": "flat",
+            "counts": {
+              "bullish": 0,
+              "bearish": 0,
+              "neutral": 4
+            },
+            "top_symbol": "CRDO",
+            "top_signal": "neutral",
+            "top_score": 45,
+            "stock_count": 4
+          }
+        ],
+        "mode": "premarket",
+        "language": "en",
+        "llm_synthesis_used": false,
+        "llm_synthesis_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+        "disclaimer": "Generated from public market data and news for research and education. Not financial advice; data may be delayed, incomplete, or wrong."
+      }
+    },
+    {
+      "key": "arxiv",
+      "payload_key": "papers",
+      "title": "arXiv Papers",
+      "icon": "📄",
+      "items": [],
+      "meta": {
+        "papers_fetched": 100,
+        "papers_after_keyword_filter": 30,
+        "papers_after_llm_filter": 0,
+        "count": 0
+      }
+    },
+    {
+      "key": "hacker_news",
+      "payload_key": "hacker_news",
+      "title": "Hacker News",
+      "icon": "🔥",
+      "items": [
+        {
+          "id": 51133672,
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "score": 634,
+          "created_at": "2026-12-31T15:01:25Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51133672",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51121955,
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "score": 550,
+          "created_at": "2026-12-30T18:09:34Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51121955",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51130327,
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+          "score": 409,
+          "created_at": "2026-12-31T09:16:33Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51130327",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51123733,
+          "title": "Nobody asked for this AI future",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "score": 196,
+          "created_at": "2026-12-30T20:14:05Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51123733",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51131263,
+          "title": "I just stole $960 from the lemmy.1095.me spambots",
+          "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+          "score": 186,
+          "created_at": "2026-12-31T11:11:00Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51131263",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51129875,
+          "title": "California outlaws free AI tools that won't tag your pictures",
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+          "score": 171,
+          "created_at": "2026-12-31T08:00:01Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51129875",
+          "summary": "Story: summary generation failed."
+        },
+        {
+          "id": 51122825,
+          "title": "Claude 5.6 now bans genealogical research?",
+          "url": "https://imgur.com/a/3YQon9a",
+          "score": 123,
+          "created_at": "2026-12-30T19:13:52Z",
+          "comments_url": "https://news.ycombinator.com/item?id=51122825",
+          "summary": "Story: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 7
+      }
+    },
+    {
+      "key": "github_trending",
+      "payload_key": "github_trending",
+      "title": "GitHub Trending",
+      "icon": "⭐",
+      "items": [
+        {
+          "full_name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+          "stars_today": 1251,
+          "total_stars": 15730,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "stars_today": 1482,
+          "total_stars": 363376,
+          "language": "Shell",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "stars_today": 178,
+          "total_stars": 55869,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "stars_today": 971,
+          "total_stars": 90380,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "soxoj/maigret",
+          "url": "https://github.com/soxoj/maigret",
+          "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+          "stars_today": 134,
+          "total_stars": 42763,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "stars_today": 1192,
+          "total_stars": 227121,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "stars_today": 430,
+          "total_stars": 9247,
+          "language": "TypeScript",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "hatchet-dev/hatchet",
+          "url": "https://github.com/hatchet-dev/hatchet",
+          "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+          "stars_today": 22,
+          "total_stars": 8672,
+          "language": "Go",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        },
+        {
+          "full_name": "bytedance/deer-flow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+          "stars_today": 403,
+          "total_stars": 88139,
+          "language": "Python",
+          "topics": [],
+          "summary": "Repo: summary generation failed."
+        }
+      ],
+      "meta": {
+        "count": 9
+      }
+    }
+  ],
+  "meta": {
+    "papers_fetched": 100,
+    "papers_after_keyword_filter": 30,
+    "papers_after_llm_filter": 0,
+    "llm_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "scoring_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "summarization_model": "google/gemini-2.5-flash-lite-preview-09-2025",
+    "duration_seconds": 636
+  },
+  "quote_of_day": [],
+  "hitokoto": [
+    {
+      "quote": "勇气是在黑夜中重新点燃火焰。",
+      "author": "蔚蓝档案",
+      "source": "蔚蓝档案",
+      "category": "c"
+    }
+  ],
+  "arxiv": [],
+  "papers": [],
+  "hacker_news": [
+    {
+      "id": 51133672,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "score": 634,
+      "created_at": "2026-12-31T15:01:25Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51133672",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51121955,
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "score": 550,
+      "created_at": "2026-12-30T18:09:34Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51121955",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51130327,
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "score": 409,
+      "created_at": "2026-12-31T09:16:33Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51130327",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51123733,
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "score": 196,
+      "created_at": "2026-12-30T20:14:05Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51123733",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51131263,
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "score": 186,
+      "created_at": "2026-12-31T11:11:00Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51131263",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51129875,
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "score": 171,
+      "created_at": "2026-12-31T08:00:01Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51129875",
+      "summary": "Story: summary generation failed."
+    },
+    {
+      "id": 51122825,
+      "title": "Claude 5.6 now bans genealogical research?",
+      "url": "https://imgur.com/a/3YQon9a",
+      "score": 123,
+      "created_at": "2026-12-30T19:13:52Z",
+      "comments_url": "https://news.ycombinator.com/item?id=51122825",
+      "summary": "Story: summary generation failed."
+    }
+  ],
+  "github_trending": [
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars_today": 1251,
+      "total_stars": 15730,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars_today": 1482,
+      "total_stars": 363376,
+      "language": "Shell",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars_today": 178,
+      "total_stars": 55869,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars_today": 971,
+      "total_stars": 90380,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "stars_today": 134,
+      "total_stars": 42763,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars_today": 1192,
+      "total_stars": 227121,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "stars_today": 430,
+      "total_stars": 9247,
+      "language": "TypeScript",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "stars_today": 22,
+      "total_stars": 8672,
+      "language": "Go",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    },
+    {
+      "full_name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "stars_today": 403,
+      "total_stars": 88139,
+      "language": "Python",
+      "topics": [],
+      "summary": "Repo: summary generation failed."
+    }
+  ],
+  "us_stocks": [
+    {
+      "symbol": "HUT",
+      "name": "Hut 8",
+      "sector": "Compute Mining",
+      "sector_key": "compute_mining",
+      "benchmark_etfs": [
+        "WGMI",
+        "BTC-USD"
+      ],
+      "signal": "bearish",
+      "score": 34,
+      "confidence": "low",
+      "setup_type": "risk_watch",
+      "price": 51.53,
+      "previous_close": 53.35,
+      "premarket_change_pct": -3.41,
+      "change_5d_pct": -6.5,
+      "change_20d_pct": -17.82,
+      "volume_ratio": 0.87,
+      "relative_strength_pct": -3.26,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "8-K",
+      "summary": "Bearish/risk setup from -3.4% vs previous close, negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -3.4%.",
+        "5-day relative strength: -3.3 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Improves if price reclaims previous close and negative headlines are not confirmed."
+      ],
+      "risk_flags": [
+        "negative headline: Hut 8 Slides as Investors Reassess AI Build-Out Risks After Earlier Rally - Quiver Quantitative",
+        "negative headline: Hut 8 Stock Falls 7% Even as Bitcoin Rises While AI Data Center Debt Fears Shake Crypto Miners Turned Tech - International Business Times Australia"
+      ],
+      "sources": [
+        {
+          "title": "Hut 8 (HUT) Down 7.2%: GF Value $31.08 vs $53.35 - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYmctMWlQWUNNTUF4MjVQX2lvQ19RUUt6WmJOM2ctR2p5Z3FEVWZ1Q2t2Vi1IRDVKTUJzLVhYOHJnLVNpeDRDeE9OOXE0X05vTlpwZC02Vlh4WDdSanp5UTVIa0p4S0o5cmJKR3lXVTU0U1JzSk9EZjQxaTFfOFp4a0tGSmE?oc=5",
+          "domain": "https://www.gurufocus.com",
+          "published_at": "2026-12-30T22:52:46+00:00",
+          "provider": "google_news_rss",
+          "source": "GuruFocus"
+        },
+        {
+          "title": "Hut 8 Slides as Investors Reassess AI Build-Out Risks After Earlier Rally - Quiver Quantitative",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQVByRHZIMGduY0o5MDZYTzYyTHduXzV2T05LSEJwQ2FmUURfYUhrUzl0ejFVT2JSV3pTVDVIM1hteG5WUEY5NUtkMFhOQnNFY3BaSUhGQ1A5UENBal83dC1pdTRVWVdOVDJHV3FVZXpxZDNwMEF2Z0xob0RGUXlnN3R1dTlhZzVtM1E5ZWJzVVBSaVAtdHRWbXJwT2hPWUxPbmNSUk9KOHJxUQ?oc=5",
+          "domain": "https://www.quiverquant.com",
+          "published_at": "2026-12-30T21:19:00+00:00",
+          "provider": "google_news_rss",
+          "source": "Quiver Quantitative"
+        },
+        {
+          "title": "Hut 8 Stock Falls 7% Even as Bitcoin Rises While AI Data Center Debt Fears Shake Crypto Miners Turned Tech - International Business Times Australia",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rS05hV3p2YUpzbnJKTXI0TWJWNG91WklNcjJ3NG1HeFFRdXZpejQzU3VxeVI0MTVRbnQ1Rkc0LWlrQVFzRVItYmM5M3lQSHBFR3VTSkcwbi1oam1KRWFjTG1hTlVGdEh5NTNfRk1XdDJGNHFTaWRWSnJzTm9aUQ?oc=5",
+          "domain": "https://www.ibtimes.com.au",
+          "published_at": "2026-12-30T22:21:15+00:00",
+          "provider": "google_news_rss",
+          "source": "International Business Times Australia"
+        }
+      ],
+      "filings": [
+        {
+          "form": "8-K",
+          "filed_at": "2026-12-01",
+          "accession_number": "0001104659-26-133026",
+          "provider": "sec"
+        },
+        {
+          "form": "8-K",
+          "filed_at": "2026-11-30",
+          "accession_number": "0001104659-26-132818",
+          "provider": "sec"
+        },
+        {
+          "form": "SCHEDULE 13G/A",
+          "filed_at": "2026-11-16",
+          "accession_number": "0000919574-26-008120",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/hut",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=HUT&owner=exclude"
+    },
+    {
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "sector": "Compute Mining",
+      "sector_key": "compute_mining",
+      "benchmark_etfs": [
+        "WGMI",
+        "BTC-USD"
+      ],
+      "signal": "neutral",
+      "score": 37,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 9.56,
+      "previous_close": 9.79,
+      "premarket_change_pct": -2.35,
+      "change_5d_pct": -1.31,
+      "change_20d_pct": -23.22,
+      "volume_ratio": 1.16,
+      "relative_strength_pct": 1.93,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "8-K",
+      "summary": "Watchlist item from -2.4% vs previous close, negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -2.4%.",
+        "5-day relative strength: +1.9 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [
+        "negative headline: WULF Stock Drops On CEO Share Sale: But Prager Says ‘I Have Considerable Skin In The Game’ - TradingView"
+      ],
+      "sources": [
+        {
+          "title": "‘I Have Considerable Skin in the Game,’ Says TeraWulf CEO Paul Prager After Selling 500,000 Shares. The Stock Is Down 18% in a Month - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxON1dVVS1tVFEwdklnYkNIS1p1RTVucU5wbThyQ2d5Q1l5OW4yMVo3dkVFUWFqTW5LUGE3Njg2SmdZX0xGM083SEl6VWdTYWdRdk5aUk42UHUtamFBSm02X1hvUzdkVnZMdGliaUxXRUdXeGJlTjNoRUhUQ1ZmWE43aXVqdEctdXNZWUpIOHZnbjlxczZ3OGloTjJHZF9JX2ZZZ0tEVjlsMmozZHRWUy16alNJNTBVWGFIZG1XRG1GbGZSSWxzeHZfNFJCTXVLaGR1MEZfT1hKRjNObTMwTEFDdkZ1bHZNdzZSU2hkM0V1cDhDNDNOZjBPMmxYNS1NRlNHSnJFTGlpSVJWaURQREFvdVI3aEd2RjNBdjJ2WUp6TFdqSkpUbW5aVGxVbmFhYlRmZnpWNVJn?oc=5",
+          "domain": "https://www.theglobeandmail.com",
+          "published_at": "2026-12-31T14:58:07+00:00",
+          "provider": "google_news_rss",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "WULF Stock Drops On CEO Share Sale: But Prager Says ‘I Have Considerable Skin In The Game’ - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZVNkOXVOa2Fya19LT196MXBvbEVzWkt3X29hcmE5SzJFMnNra0xjQVVXSUpmNGFDcGtVRDFFR0pBb3pZUHZ1b0xGN3lmRU9MV2Y0VkUyR2VHYVZYNzlMSC03dElfQzl5bDZWaEFFMUZDS005d2Roand4Ykp4TXFYMEtwb1M1M1pHa05BZE5uVFVIcFRTMmFZRHFQeHVCa3piYnJwcmI3bGtNOGtCUGFIOGFUR2ZlaFdJTHExd0thanVUNVhKYXYxbTI3NUxwREx1dmVKeE9MUWFpWWJUVE5RNw?oc=5",
+          "domain": "https://fr.tradingview.com",
+          "published_at": "2026-12-30T22:06:56+00:00",
+          "provider": "google_news_rss",
+          "source": "TradingView"
+        },
+        {
+          "title": "Who Owns TeraWulf (WULF)? Vanguard Held 8.5% of the Shares - FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95WGYyMEQ4YmVSbXdmaUROcENkbmZ4eV8wWE9temF4REZhQ2Z6VWQzeU9QamRPVGx3eXg2MFAwbG1wSWNjZGFMNXVtLW9pbnRFU2JlYQ?oc=5",
+          "domain": "https://fourweekmba.com",
+          "published_at": "2026-12-30T19:58:49+00:00",
+          "provider": "google_news_rss",
+          "source": "FourWeekMBA"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-12-29",
+          "accession_number": "0001628280-26-081454",
+          "provider": "sec"
+        },
+        {
+          "form": "144",
+          "filed_at": "2026-12-29",
+          "accession_number": "0000950142-26-003382",
+          "provider": "sec"
+        },
+        {
+          "form": "8-K",
+          "filed_at": "2026-12-28",
+          "accession_number": "0001628280-26-081321",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/wulf",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=WULF&owner=exclude"
+    },
+    {
+      "symbol": "IREN",
+      "name": "IREN Ltd",
+      "sector": "Compute Mining",
+      "sector_key": "compute_mining",
+      "benchmark_etfs": [
+        "WGMI",
+        "BTC-USD"
+      ],
+      "signal": "neutral",
+      "score": 39,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 12.53,
+      "previous_close": 13.04,
+      "premarket_change_pct": -3.95,
+      "change_5d_pct": 5.67,
+      "change_20d_pct": -17.36,
+      "volume_ratio": 0.96,
+      "relative_strength_pct": 8.91,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "8-K",
+      "summary": "Watchlist item from -4.0% vs previous close, negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -4.0%.",
+        "5-day relative strength: +8.9 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [
+        "negative headline: IREN (IREN) Falls 7.7%, GF Score 73/100 - GuruFocus"
+      ],
+      "sources": [
+        {
+          "title": "IREN Stock Quote Price and Forecast - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdDVXV1JwY0tfU2Rwajd5dWdoUFNQYWUzbGhtTDlwWnFOMGI5Q3dMT2xkZUx1a1c3QzhsMmNfQUZQX1ozYWp5T3FkOGlBMDlf?oc=5",
+          "domain": "https://www.cnn.com",
+          "published_at": "2026-12-31T08:37:19+00:00",
+          "provider": "google_news_rss",
+          "source": "CNN"
+        },
+        {
+          "title": "What to Know About the M&A Rumors Impacting IREN Stock Today - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOblR5ZVV4eXp5VEItWHFoQWZncExkbzhIV19OVExyYVJ0LUJrNGxDcVdOYUQyUkNfT0hlMzRLdW11RGp6Zk1nX29fdGxMVzF6ODdzelJzQVRFREVydFNmdWhqSW52QUZpdTloTlBvWTIyTjlpY2Y1NW9kUlhYcVVpMzA5UG8xUkN0SXRDOFVnNHNKb0JkSGVpNg?oc=5",
+          "domain": "https://finance.yahoo.com",
+          "published_at": "2026-12-30T21:26:40+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "IREN (IREN) Falls 7.7%, GF Score 73/100 - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lcHcxXzA4RzBjVGphYWhuaHhBLVp3Zjk0bGNlZDFieWpiUzlJTkI3cTZNV25KdVg3RGlCaTdvRkFBOE5MUlJBTllDNFpLYlFVNjRxQ24zdDJaNlFWVy1jSy02QXlWSHdFTkoyTWNxdS11OFlRb1VadkpZalM?oc=5",
+          "domain": "https://www.gurufocus.com",
+          "published_at": "2026-12-30T23:00:24+00:00",
+          "provider": "google_news_rss",
+          "source": "GuruFocus"
+        }
+      ],
+      "filings": [
+        {
+          "form": "8-K",
+          "filed_at": "2026-12-01",
+          "accession_number": "0001140361-26-046374",
+          "provider": "sec"
+        },
+        {
+          "form": "SCHEDULE 13G",
+          "filed_at": "2026-11-19",
+          "accession_number": "0001104659-26-130230",
+          "provider": "sec"
+        },
+        {
+          "form": "SCHEDULE 13G",
+          "filed_at": "2026-11-18",
+          "accession_number": "0001595888-26-000170",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/iren",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=IREN&owner=exclude"
+    },
+    {
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "sector": "Compute Mining",
+      "sector_key": "compute_mining",
+      "benchmark_etfs": [
+        "WGMI",
+        "BTC-USD"
+      ],
+      "signal": "neutral",
+      "score": 40,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 6.16,
+      "previous_close": 6.41,
+      "premarket_change_pct": -3.98,
+      "change_5d_pct": -3.61,
+      "change_20d_pct": -6.7,
+      "volume_ratio": 0.83,
+      "relative_strength_pct": -0.37,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "4",
+      "summary": "Watchlist item from -4.0% vs previous close, negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -4.0%.",
+        "5-day relative strength: -0.4 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Cipher Mining (NASDAQ:CIFR) Keeps Mostly Favorable Coverage As Ratings Are Reaffirmed - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLXlLUzQ0WXlrQ0Q4SkxpQlBzWkVZZzFoX1E0ZmR1YlhMOUV4RVVOQ1NfeVhyclVRVkoxNzRJcUxsaXY5aDN3Z3NuT1dkSkVRd3UwYlZ3Zi1GVWo1STZtSDFsa0dJV25BOHhkbi1qaDlSNS1hOGpnajJuSUgzZ2h1MmpNM01VVGN1b0lJYzlsSTM0Vzk0RzVSdl9Oa0RqWU1VdFhXUDVidzNoVlh5aEhiMmF6VzZKUVFmYkdvNlBHTm5rZXhiSEE?oc=5",
+          "domain": "https://kalkinemedia.com",
+          "published_at": "2026-12-31T16:04:00+00:00",
+          "provider": "google_news_rss",
+          "source": "Kalkine Media"
+        },
+        {
+          "title": "Why Is Cipher Digital Stock Falling on Wednesday? - Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVV5TXJtdVRTamdFWTJiY2l3THBHMDU5Vkl4VGh3TG9HMTFmSk5LOWlZeVFvNXh4S0txNk1WdENPRGN4S3E5ZFVWejcyRFlxMHBJTWZUY3FweDNvbExvc1ZEb3FTUlphZXQwRE85akU1UnJiQVE2V2xXME1ibHl1ZkxEaW5zMGxnS0lXd04yQzBpcXZCN1pTemZraHRHMVQxcDFoTXpnUG15Tk0zc0E?oc=5",
+          "domain": "https://www.benzinga.com",
+          "published_at": "2026-12-30T17:39:17+00:00",
+          "provider": "google_news_rss",
+          "source": "Benzinga"
+        },
+        {
+          "title": "AI Infrastructure Stocks in 2027: Which Companies Could Double Their Revenue? - Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXZYeDdEVlE3eGl6VXY5c0VaZ0hDcUFjNEZ6bXpDMjJQT2Rna3NJTGZzdl93aWtRaVljeGhLOFY2bDVlUjhKU2NTRTE3aWdmWEZ4dE8zU3BGM3ViZGJoaGhVUnFSbTRxc0dxV3luNGtsalNJT2ZBTmtWLUFwdkZoemNYbGtOSExBTnZlUDBxMjkzaDlGdFNOT1hONnpUSE9TWWVQbmxB?oc=5",
+          "domain": "https://coinpaper.com",
+          "published_at": "2026-12-31T01:46:07+00:00",
+          "provider": "google_news_rss",
+          "source": "Coinpaper"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-12-28",
+          "accession_number": "0001299581-26-000009",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-12-23",
+          "accession_number": "0001887616-26-000028",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-12-23",
+          "accession_number": "0001887627-26-000016",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/cifr",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=CIFR&owner=exclude"
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "sector": "Foundry",
+      "sector_key": "foundry",
+      "benchmark_etfs": [
+        "SMH",
+        "SOXX"
+      ],
+      "signal": "neutral",
+      "score": 42,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 55.42,
+      "previous_close": 56.57,
+      "premarket_change_pct": -2.02,
+      "change_5d_pct": -0.53,
+      "change_20d_pct": -9.55,
+      "volume_ratio": 0.63,
+      "relative_strength_pct": 1.22,
+      "sector_trend": "negative",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "13F-HR, 4",
+      "summary": "Watchlist item from -2.0% vs previous close, negative sector tape, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -2.0%.",
+        "5-day relative strength: +1.2 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [
+        "negative headline: INTC Shareholder Alert: Intel Corporation Securities Class Action Lawsuit - Investors Should Contact SueWallSt - Morningstar"
+      ],
+      "sources": [
+        {
+          "title": "Intel Corporation (INTC) stock price, news, quote and history - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95MGptU21XWDZrTzRVekxEZzEtVkFPeGQyNEQtWWt2cG8wV1VJa2hUY0RzTE1lN3lmYk5tTzd6eVFibUw5R050OUZYYzNicVE3Z0E?oc=5",
+          "domain": "https://sg.finance.yahoo.com",
+          "published_at": "2026-12-31T15:27:06+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance Singapore"
+        },
+        {
+          "title": "INTC Shareholder Alert: Intel Corporation Securities Class Action Lawsuit - Investors Should Contact SueWallSt - Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUGw4aEFnS0lXeVhzanZ4b2pwQWV2RTFhN2hEUno0cFFKeHNTUTlEWTVWQWR6Q1A5QmFLWlJEektQc2Fld1BJTGVrOW9ycEtxVWtzXzdRdkpBbE5Kb05XUW00MWlzdEQ4YkVmaHc3alREYUFBcnBxb2NhYUllUE9zcjBOcUlJemhsajVPRUQ5SktKWWNRdE1zMDZIRTVIdVlPRG5HeGtkbDM5aVBZdngxdjZDT2p0Zmx0THJ5ZF9RVWt2QWc5MTNUZEV1UHRTT1ZQZjJreWZ2YW9laUJZa2I4b0k3RGJvcS1uS3cxc01LNi1xZE1zMWtnVEc5VV8?oc=5",
+          "domain": "https://www.morningstar.com",
+          "published_at": "2026-12-31T15:09:00+00:00",
+          "provider": "google_news_rss",
+          "source": "Morningstar"
+        },
+        {
+          "title": "Server Supply, Not PCs, Could Lift Intel Stock - Trefis",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWndES3dpYzUxZlVkZWliTEZGQzRZMXVFNzhhTVdUSXIteG4xRzM2ZVV4VXQzQ1RuaVVscy1OcUhUY2F5YmxHSkFwMGNrX21MdGp5Tnh4d1htUlZqN3ROUFpadVpsVjRZM0V3NHdCWEIxWnItb2E4SUJwT2lsc3VVTHE1aXRBNWlPNHFmb1RzY0ZkUE04RElIMTRnaVJrcjE4NFo5X2VpZl8?oc=5",
+          "domain": "https://www.trefis.com",
+          "published_at": "2026-12-31T11:58:27+00:00",
+          "provider": "google_news_rss",
+          "source": "Trefis"
+        }
+      ],
+      "filings": [
+        {
+          "form": "13F-HR",
+          "filed_at": "2026-11-16",
+          "accession_number": "0000050863-26-000197",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-04",
+          "accession_number": "0000050863-26-000195",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-02",
+          "accession_number": "0000050863-26-000194",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/intc",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=INTC&owner=exclude"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "sector": "Hyperscale Cloud",
+      "sector_key": "hyperscale_cloud",
+      "benchmark_etfs": [
+        "QQQ",
+        "IGV",
+        "XLK"
+      ],
+      "signal": "neutral",
+      "score": 55,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 268.0,
+      "previous_close": 271.84,
+      "premarket_change_pct": -1.41,
+      "change_5d_pct": -0.36,
+      "change_20d_pct": 3.57,
+      "volume_ratio": 0.66,
+      "relative_strength_pct": -1.16,
+      "sector_trend": "flat",
+      "news_sentiment": "positive",
+      "news_count": 3,
+      "earnings_status": "8-K",
+      "summary": "Watchlist item from -1.4% vs previous close, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -1.4%.",
+        "5-day relative strength: -1.2 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Amazon (AMZN) Stock Could Trade At A Discount To Cash Flow - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVEV2ck4tdmdtRWFfOXFJX0NuQzRvYTRaWGFieXVDQ2FCQ0laQ1plMURlcFhOSHlmdFh4R3RsOHdqRHBzdVd1dnZ1U0lqb2lWMVowMjVHU2trU0ZoS3dQRFdIRFdDWFRKRXFUVjhzVlpZRmNVS2hyR1RhT1FNTWo3MEJOMVA2Rm55VF9aT2ZVdVJuMENNX2tRSFFn?oc=5",
+          "domain": "https://finance.yahoo.com",
+          "published_at": "2026-12-31T12:10:19+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Amazon: AI And Satellite Struggles Persist, Backlog And Commerce Save The Day (AMZN) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV1JhS3RuVXVJWkIyMjg4MDVDeFVLUWo5VnBfMTVJUDVqSTZxbTJhY0pCV3hCZGFtTDR5SGl2Y1FqOTdvOEZXVlBiTE4wRUlqU3AzU0VvaTM5UzJJM0NCZFFKNmlrclBwLUZUaF8tTVlUZGwwclV5Rkg2TEdyM1lVb1RENGpra2Zna3VZcEFvUU94MkFReF9OVnYySkhfVmMxMExqS1FzSnYxVC1rUlI4OHV1WWE1SGM?oc=5",
+          "domain": "https://seekingalpha.com",
+          "published_at": "2026-12-31T14:08:39+00:00",
+          "provider": "google_news_rss",
+          "source": "Seeking Alpha"
+        },
+        {
+          "title": "Amazon Is the Only Hyperscaler Beating the Nasdaq-100 in 2026. Here’s Why. - Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaU0tMXZwQXU5WXVrY3JLN1NLRnNQdzhSOGxDb0pjLTdqNW1yWE5teXBQSXhrYmduWWhXc0xfZ3JGWW9SNWxLQTNBbTNyZDd4emI0RVRBR1hKVVhndDZXeWFESldZbXZBZWgySTFZN083aDNkbUJ1Y2tNZHJGZW9zMllCYUo1XzJaUEtod09ZNS1VNnhEZ0JWNE14LWJ5VFJKNGNQOFZUbVdtOG9qS2tWMEc0TFkyZw?oc=5",
+          "domain": "https://www.barchart.com",
+          "published_at": "2026-12-31T17:16:48+00:00",
+          "provider": "google_news_rss",
+          "source": "Barchart.com"
+        }
+      ],
+      "filings": [
+        {
+          "form": "8-K",
+          "filed_at": "2026-12-04",
+          "accession_number": "0001104659-26-134848",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-12-03",
+          "accession_number": "0001018724-26-000060",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-24",
+          "accession_number": "0001374545-26-000012",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/amzn",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=AMZN&owner=exclude"
+    },
+    {
+      "symbol": "CRDO",
+      "name": "Credo Technology",
+      "sector": "Networking Equipment",
+      "sector_key": "networking_equipment",
+      "benchmark_etfs": [
+        "IGN",
+        "XLK"
+      ],
+      "signal": "neutral",
+      "score": 45,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 86.88,
+      "previous_close": 88.23,
+      "premarket_change_pct": -1.53,
+      "change_5d_pct": -5.44,
+      "change_20d_pct": -24.6,
+      "volume_ratio": 0.6,
+      "relative_strength_pct": -5.75,
+      "sector_trend": "flat",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "3, 4",
+      "summary": "Watchlist item from -1.5% vs previous close, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -1.5%.",
+        "5-day relative strength: -5.8 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Why Is Credo Technology Group (CRDO) Down 21.9% Since Last Earnings Report? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHRPcllOWHp0ZVl6eTFTWW5lR0tpLUx6X2VfQk9ldk5lX3kxN0tuMUU2dTNLR2EwOVk2VHByTGFCdE5aQUp3cGtWSGVPOHJBZ25BY0ZBQmhPT0tGRGhhNkowYTRNdEVKaFJWT0sxSU9Yb3NleUZnV0JrQnJqOGhrSG1XbndWbEIyV2h1N1p0YnNpMDJyMDNKTEZvOVQ?oc=5",
+          "domain": "https://finance.yahoo.com",
+          "published_at": "2026-12-31T15:30:03+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Credo Technology (NASDAQ:CRDO) Retreats As AI Networking Chips Come Under Fire - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTURwRm5zSkx1RG1qRTVWczdkNFJIX0ozOEVhZW5uaFpETVAtdGt1Mm8tQmhOWTQ2VmJGM3M5VXdpUThTOXBfVEdnV09GalFUSF95WXJjR0NsU0xQVHVYS1VHekxlbVYxOXFrTGtlZy1HRmRiYlVvOFpZSklWWEJtNG1kSU93YWNGaVlTMDBiU0p3WnVPc2tWYTNod1JaV0lteWlLX0phMEo2cDBta0pVZ0V2WnZ0TTlaYmJIQWtlNERfclRnOXpLX09KeThSVU0?oc=5",
+          "domain": "https://kalkinemedia.com",
+          "published_at": "2026-12-30T19:22:00+00:00",
+          "provider": "google_news_rss",
+          "source": "Kalkine Media"
+        },
+        {
+          "title": "Analyst data reveals Wall Street’s top consensus chip stock buys for 2027 - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNXBrYWRjaW91ZUZVU1hLb3FwaFNGSjZoOWp3QlM0TU9YSVZ2NGVYRWM1WG5EZnlIdTBLVkpaUDk3OXVaYkhybTF3aHhmZnVpcWNPX0NpeXpBVUU4WGg5Q3FKaW1KeFozQ0RJX1FvNU1YMmFEMXV5MXE2Q0dvMjlHbUxNLUtkeGNxS1ByckY4WVRKSlJldWdsY2VNd1pvOERoZm9mc0Z6MGxhclpOaW0xeXBieURCNFo0OWxOZmRhZVRubDhmSkdPRlJkd2lqR1E?oc=5",
+          "domain": "https://www.investing.com",
+          "published_at": "2026-12-31T12:08:05+00:00",
+          "provider": "google_news_rss",
+          "source": "Investing.com"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-12-29",
+          "accession_number": "0001628280-26-081452",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-12-28",
+          "accession_number": "0001628280-26-081315",
+          "provider": "sec"
+        },
+        {
+          "form": "3",
+          "filed_at": "2026-12-23",
+          "accession_number": "0001628280-26-081149",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/crdo",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=CRDO&owner=exclude"
+    },
+    {
+      "symbol": "VRT",
+      "name": "Vertiv Holdings",
+      "sector": "Servers and Thermal Management",
+      "sector_key": "servers_thermal",
+      "benchmark_etfs": [
+        "SMH",
+        "XLK"
+      ],
+      "signal": "neutral",
+      "score": 55,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 175.03,
+      "previous_close": 180.58,
+      "premarket_change_pct": -3.07,
+      "change_5d_pct": -0.62,
+      "change_20d_pct": -10.89,
+      "volume_ratio": 0.67,
+      "relative_strength_pct": -0.02,
+      "sector_trend": "flat",
+      "news_sentiment": "positive",
+      "news_count": 3,
+      "earnings_status": "144, 4",
+      "summary": "Watchlist item from -3.1% vs previous close, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -3.1%.",
+        "5-day relative strength: -0.0 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Vertiv Holdings, LLC (VRT) Stock Forecasts - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWXJxbENmeVRJZVdMaWVjNXlRcDFBOGlmWkdFd25sQ29UaFpIdkJNNDU3SVlaS1hRSWpLSHJZRF83b3Q4eHl5LTZIMmVzRGRFUzdNNnY0ZklaSENRMk5hSnJtVVoxUE5vX2VzZEFaVzVrLUZKQW1KNDgzYXBaS1FFSVRQNXFSNm42alduRjBxVQ?oc=5",
+          "domain": "https://finance.yahoo.com",
+          "published_at": "2026-12-31T02:10:50+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "VRT Gains From Strong Operating Margin Growth: Can It Beat APH & TER? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzBRdGpZcGNOaGtsWWxXLVFwOGNzN2M1SHVNTUpGdWNoWGRvVjYyUUNVeDN5NTVxVmZsdjdMYnozdERXVXA1YUxrM1J5dTZsaV9HQlNucmxLNGN5Z1RWdGo5azNMc2VsTEd6c0xaLURuY0hqeDhwVTc2cHpVNzdWc3IwY0NyaXltb2JmX0JZZ09CLUFHT0UtbldvdWprMGZQZDVWVm0wNnVMdmRWcDNVdnZPaU1FS1JfbktlSTlB?oc=5",
+          "domain": "https://www.tradingview.com",
+          "published_at": "2026-12-31T14:06:00+00:00",
+          "provider": "google_news_rss",
+          "source": "TradingView"
+        },
+        {
+          "title": "How Raised Guidance At Vertiv Holdings Co (VRT) Has Changed Its Investment Story - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS1RkNFluNHV2T09KTWUtT2U4bzl1VWhwWmpQdnN1TlNpakMyamVsWEpfTmNMNzVTOEVoT3FGUGpoMzYxOHhzeU83eVpjd0o4OGVGT1FrRmM3YzNyRUJBdkJYR0IzR0U4U0txSGVObHNTcGpsdXFPVUktMVpabk16ekNvTFVMMEx0VVVNRWlCSS1wMXk4YWhLdWEyMWhZci1pNjI0eGR0Vm0weENOU0dPa1pIQ2FBdmk0QUNQNWg4WTA4TU1vMjU1ekpXVkRETXFKQnY2eFpn0gHbAUFVX3lxTE85X3NGYzY0VE9UZXRDY3lCYkRmQlZRVlVyWG1SN0FGdGF3ckt1SWJnMlpzUFRMR1FNUWZETVhCenVzOENNZm1MVXd3eEx1blQ2UUdwdThYN0JFZE4yNDk3RTNUOG85NW1tYmpvLTZUMk5DZzdMa3lEY0dTR0VFVGJOcDdnWGpIRUdOUGZ5X09VMElydDJZUTZFc1lsdl9MM0toQWpVUUJ4LTM2ZGNhT0c3bjJ4QVRKbnlQOWp3Vlg1bGpZRTJ1ai1jZ2hIYVRCY2R3bnptdFFCVFpoVQ?oc=5",
+          "domain": "https://simplywall.st",
+          "published_at": "2026-12-31T07:09:36+00:00",
+          "provider": "google_news_rss",
+          "source": "Simply Wall St"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-12-28",
+          "accession_number": "0000950142-26-003362",
+          "provider": "sec"
+        },
+        {
+          "form": "144",
+          "filed_at": "2026-12-23",
+          "accession_number": "0001950047-26-012632",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-12-18",
+          "accession_number": "0001628280-26-080445",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/vrt",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=VRT&owner=exclude"
+    },
+    {
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "sector": "Networking Equipment",
+      "sector_key": "networking_equipment",
+      "benchmark_etfs": [
+        "IGN",
+        "XLK"
+      ],
+      "signal": "neutral",
+      "score": 54,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 227.36,
+      "previous_close": 233.24,
+      "premarket_change_pct": -2.52,
+      "change_5d_pct": 3.07,
+      "change_20d_pct": 19.18,
+      "volume_ratio": 0.57,
+      "relative_strength_pct": 2.76,
+      "sector_trend": "flat",
+      "news_sentiment": "mixed",
+      "news_count": 3,
+      "earnings_status": "4",
+      "summary": "Watchlist item from -2.5% vs previous close, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -2.5%.",
+        "5-day relative strength: +2.8 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "The Highest-Rated Data Center Stock for 2027 Might Surprise You - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTNzaHcteC13cnlqUGdLN3hrYzI2OGtCdXBoc3NDSEJNamtIZmc1ZEY0RGJ0eFZBd1VKYVVVSkthTTl6dHNqbWNiaEdQZlA2Sk5DQUFMMkpraWY0WTl2aWFYUW56Vl9LYUdLVEw4b3EwRjhTcUgtU0IxaXB1SmJtWUxWSWotTlN3Rml6eGxXNkxNTkpLUzBB?oc=5",
+          "domain": "https://finance.yahoo.com",
+          "published_at": "2026-12-30T21:08:28+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "RPG, SMCI, ANET, TKO: Large Outflows Detected at ETF - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVIxTGZnTVV1amRWMDRqWm5pNVNxMzNNUTdyc0RTM1RucjZMNkQ3ejVqUUlhNFRvTjFKWFg1YWtyeS1LY3F2cFI3WHJhZEVyRFR5ckppZ0FlNkhCMEFQbkFEbUpDWG1ab0YwZmhHaGhpOTZLMzhzc3ZydVlubWxzakZ6QQ?oc=5",
+          "domain": "https://www.nasdaq.com",
+          "published_at": "2026-12-31T16:12:00+00:00",
+          "provider": "google_news_rss",
+          "source": "Nasdaq"
+        },
+        {
+          "title": "AppLovin, Okta Among The Dozen Hot Stocks Joining IBD Watchlists - Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSm5sd3lKV0N3TXhUMUR0VndWX18zNXdIUW4xNk1sUUt4MlpISm1yOWpCcHBQZmtBMi16Q1R6RWRlLUZUcWl4ZlpKc3U1YmlrbkczNU1lbkJhVWFETTVYNGZhWDktWlpFdGZxekdhNFFUeS1KY0pBbUp0QjA2R0hSZW42emZsMnlsdlphUEt0ZXl0djhUWGRyc1ZadWFWY2diaFNpN1FzVQ?oc=5",
+          "domain": "https://www.investors.com",
+          "published_at": "2026-12-30T23:30:00+00:00",
+          "provider": "google_news_rss",
+          "source": "Investor's Business Daily"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-12-23",
+          "accession_number": "0001596532-26-000342",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-12-23",
+          "accession_number": "0001596532-26-000341",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-12-21",
+          "accession_number": "0001596532-26-000338",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/anet",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=ANET&owner=exclude"
+    },
+    {
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "sector": "Servers and Thermal Management",
+      "sector_key": "servers_thermal",
+      "benchmark_etfs": [
+        "SMH",
+        "XLK"
+      ],
+      "signal": "neutral",
+      "score": 54,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 355.5,
+      "previous_close": 359.36,
+      "premarket_change_pct": -1.07,
+      "change_5d_pct": 3.05,
+      "change_20d_pct": 1.8,
+      "volume_ratio": 0.51,
+      "relative_strength_pct": 3.65,
+      "sector_trend": "flat",
+      "news_sentiment": "positive",
+      "news_count": 3,
+      "earnings_status": "144, 4",
+      "summary": "Watchlist item from -1.1% vs previous close, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -1.1%.",
+        "5-day relative strength: +3.6 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Is Dell Stock A Real Bargain After Its Drop? - Trefis",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTnJ0elBVLWRybGc4SWROR25CRVhDemFlMGQtX016SnpiYmlVWkhuYmswVnNqazFjNWtjYjU4OVVJNjEtOVhWOHU0SEdpZ1d2Q19vbTR3WTV3M29tLThISU44WVpzYXotbWliSk1DSXN0ejhod05kMHBPN1V4Q0lra202VEJkN2t6YkF6M29kT0VUcWFxS0U1U192ckNPazVublFoeVkzZw?oc=5",
+          "domain": "https://www.trefis.com",
+          "published_at": "2026-12-31T10:07:56+00:00",
+          "provider": "google_news_rss",
+          "source": "Trefis"
+        },
+        {
+          "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa0lRc09vY2diWjhnODFWNi1MMV9NUW5Rd1gwZTI4eWNwR0ZvNnhpZEFiRWxHUmtEMU5JYzhKTUJEeWFvUHNBbDkweWdxZTFUcXRseUpvOGNBZC15WnBhS1otNWNvS29zdWlnR0YtTm9lSW54NXFwbHp0cXByVGp3NmVGME1sV1FqcERqX01uMER2V0JSTE04bEZWNnRzMzlxV2I3c0JGcXBQNjl6MlFHTmhtQWZkRkYxSXY2OXRBT1h0M0l1NjQ4TQ?oc=5",
+          "domain": "https://www.fool.com",
+          "published_at": "2026-12-31T01:00:00+00:00",
+          "provider": "google_news_rss",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Is Dell Technologies (DELL) Fully Valued Following Strong Results And AI Backlog Growth? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd2M2ZWotS3pKdEhKM0E0LWg3S203VUN3SERJSVVBM2JFazg4Wnk4OFNpSFVhMi1xc2ROWGhMX2NQQ0ZQLVliQTlOUkllWjJtcVZHc1h1Tk42cWQzUUFBd01GZWZ4aTJyODNHckN4b2RXOF9lUjNTQ2ZvWlphdng4NVVfSnRlXzRRUGJsdDBUT1E1Ul9GSXFzZUI4QVRxNjgwWnc?oc=5",
+          "domain": "https://finance.yahoo.com",
+          "published_at": "2026-12-30T20:07:27+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-12-23",
+          "accession_number": "0001662205-26-000028",
+          "provider": "sec"
+        },
+        {
+          "form": "144",
+          "filed_at": "2026-12-22",
+          "accession_number": "0001959173-26-008959",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-12-21",
+          "accession_number": "0001215588-26-000006",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/dell",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=DELL&owner=exclude"
+    },
+    {
+      "symbol": "EOSE",
+      "name": "Eos Energy",
+      "sector": "Battery and Energy Storage",
+      "sector_key": "battery_storage",
+      "benchmark_etfs": [
+        "ICLN",
+        "XLU"
+      ],
+      "signal": "neutral",
+      "score": 54,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 1.57,
+      "previous_close": 1.67,
+      "premarket_change_pct": -5.99,
+      "change_5d_pct": 27.48,
+      "change_20d_pct": -6.7,
+      "volume_ratio": 1.11,
+      "relative_strength_pct": 27.89,
+      "sector_trend": "flat",
+      "news_sentiment": "positive",
+      "news_count": 3,
+      "earnings_status": "144, 4",
+      "summary": "Watchlist item from -6.0% vs previous close, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -6.0%.",
+        "5-day relative strength: +27.9 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Eos Energy Enterprises (NASDAQ:EOSE) Stock Price Down 6.5% - Time to Sell? - MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX01xN3AzUnlCdTFjNGZlcVdIcVhtNFZtMGZ3MmlnYjhiTFV6LWstbl9yRzRaVXNMTHVzbENVdW5rTEdHWU1pdnIwc1NsQ3RmSFluTElHdE40Um54SmRXaTFCdDFXOHJrb296TUhrVUZ1MjBSbXNOY0kxdjZjNjZJU1czanJ6WlliRENJRVIybzB4akswR2xtQ1JoNktYbHkxTmdtTDN3cG9NMjg2RHFnaGk2dVZhQnJ0dFl6b3dKV0oxOV8wSXc?oc=5",
+          "domain": "https://www.marketbeat.com",
+          "published_at": "2026-12-30T18:52:12+00:00",
+          "provider": "google_news_rss",
+          "source": "MarketBeat"
+        },
+        {
+          "title": "Eos Energy Options Spot-On: On December 30th, 54,828 Contracts Were Traded, With 1.72 Million Open Interest - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQUUxQkhicEdCYWdYZ0MzaGtqTjR4c0M4YWtqa3pXRVljdExTdGRrN0pOWEkwckljVEVvQ2lfMTZrTUxOMEZ1a0o5Wk9lTG5zRmtwV0pSbkx5ZXdqb05lMVNQeWEzdGtLZ1BFYm1mUXAzV1dGLXc4TmxPVEplSWhmblVMUEV6d2I1T29FOTB4bXk0bVp1MWlUNFd0UmFRWGM5MlV1TzJB?oc=5",
+          "domain": "https://www.moomoo.com",
+          "published_at": "2026-12-30T21:57:51+00:00",
+          "provider": "google_news_rss",
+          "source": "Moomoo"
+        },
+        {
+          "title": "SPY, QQQ, DIA Slip As Santa Claus Rally Hopes Fade, But This Asian Market Has Bucked The Global Sell-Off Trend - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV09EYVpGVDdTenkxTDhWSG40bXQzNXc5XzdHUXE4VWd4NHVnRWpZcV9BM3pfLUd3ekI1R2lSZ25WcEZMdnBoRGxMWjgxRUx2VTA0emFPQ0lJME5jcktSM3FHV19xYUJBMk9hZnNuaGRPenFBamlkZzVYUW5zWGY3MjBWMGpSdlZGRVdFdnhWaHpELTdYeHVMRmJCUjdLTXBlWm9HU2ZraUZzNUw3UWhkSVNqQndBNXZVYWNhTWxIb0VMUFA0NVN6cUFadVF3LXg0eXZvWGRBNlpuOGhfOUFJYzg2RG9LZVlQX2prbE5Wb0hXMHBsMjRFWkpnbw?oc=5",
+          "domain": "https://stocktwits.com",
+          "published_at": "2026-12-30T23:34:36+00:00",
+          "provider": "google_news_rss",
+          "source": "Stocktwits"
+        }
+      ],
+      "filings": [
+        {
+          "form": "4",
+          "filed_at": "2026-12-03",
+          "accession_number": "0001628280-26-077135",
+          "provider": "sec"
+        },
+        {
+          "form": "144",
+          "filed_at": "2026-12-03",
+          "accession_number": "0001969223-26-001249",
+          "provider": "sec"
+        },
+        {
+          "form": "4",
+          "filed_at": "2026-11-24",
+          "accession_number": "0001628280-26-075620",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/eose",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=EOSE&owner=exclude"
+    },
+    {
+      "symbol": "FLEX",
+      "name": "Flex Ltd",
+      "sector": "Manufacturing",
+      "sector_key": "manufacturing",
+      "benchmark_etfs": [
+        "XLI",
+        "SMH"
+      ],
+      "signal": "neutral",
+      "score": 54,
+      "confidence": "low",
+      "setup_type": "news_watch",
+      "price": 83.92,
+      "previous_close": 85.99,
+      "premarket_change_pct": -2.41,
+      "change_5d_pct": 1.73,
+      "change_20d_pct": 6.3,
+      "volume_ratio": 1.04,
+      "relative_strength_pct": 2.05,
+      "sector_trend": "flat",
+      "news_sentiment": "positive",
+      "news_count": 3,
+      "earnings_status": "8-K",
+      "summary": "Watchlist item from -2.4% vs previous close, 3 recent headline(s).",
+      "drivers": [
+        "Move vs previous close: -2.4%.",
+        "5-day relative strength: +2.0 pts.",
+        "3 recent headline(s) in the news window."
+      ],
+      "invalidation": [
+        "Needs fresh price/news confirmation before becoming an actionable setup."
+      ],
+      "risk_flags": [],
+      "sources": [
+        {
+          "title": "Flex Ltd. (FLEXV) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XMFBtRmJITWJNN2RZTFM3aFlXU0hJN3lqN1U3SE5iRUlUQkowa2VpSzlxdEk0aW12OWVZaHV2dWN2VUJ5dC1rQ0QzN1YwN1pYUWt3?oc=5",
+          "domain": "https://ca.finance.yahoo.com",
+          "published_at": "2026-12-31T10:50:43+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo! Finance Canada"
+        },
+        {
+          "title": "Flex (NASDAQ:FLEX) Stock Moved Down to Hold by Zacks Research - MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaExET0FucjBnRTg1VUIyWDdFLXZOcjdrdEZObU15ZUJqNW5Udm9hSGZIQmw5cU4tb0U4UE9hakJHZGpCOGR0eXU2Zjk4SEh6OTROVDRyTGxvRVhKcG0xR2lFWG1ib1hSQXB1QnRJR0haelVqTUxlVkpOUWR6M1JWelFtTkZ1UVJvVWh1YkY2dG05VXYzZ29Oc0VIam01V2ZTeU1xSXNISTJELUVHbmtKUnVTRGlON2hDbllzUE13?oc=5",
+          "domain": "https://www.marketbeat.com",
+          "published_at": "2026-12-31T12:34:08+00:00",
+          "provider": "google_news_rss",
+          "source": "MarketBeat"
+        },
+        {
+          "title": "TTM Technologies, Inc. (TTMI) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBWEZSRllHMGIxMjM2cjI5ZlJjSEZqUnVnaTk0RzJ1S3hZWFVrR2lvUzhfSnZNVTF2TkR2WTRaV1Btd0R0QlFDUDJiODFNU00tdVE?oc=5",
+          "domain": "https://uk.finance.yahoo.com",
+          "published_at": "2026-12-31T08:02:19+00:00",
+          "provider": "google_news_rss",
+          "source": "Yahoo Finance UK"
+        }
+      ],
+      "filings": [
+        {
+          "form": "8-K",
+          "filed_at": "2026-12-29",
+          "accession_number": "0001104659-26-141180",
+          "provider": "sec"
+        },
+        {
+          "form": "8-K",
+          "filed_at": "2026-12-18",
+          "accession_number": "0001193125-26-502212",
+          "provider": "sec"
+        },
+        {
+          "form": "8-K",
+          "filed_at": "2026-12-16",
+          "accession_number": "0000866374-26-000054",
+          "provider": "sec"
+        }
+      ],
+      "data_quality": {
+        "quote": "delayed_fallback",
+        "news": "fresh",
+        "financials": "fresh"
+      },
+      "source_url": "https://www.nasdaq.com/market-activity/stocks/flex",
+      "financial_source_url": "https://www.sec.gov/edgar/browse/?CIK=FLEX&owner=exclude"
+    }
+  ],
+  "postdoc_jobs": [],
+  "jobs": [],
+  "supervisor_updates": [],
+  "weather": [
+    {
+      "query": "London",
+      "label": "London, England, United Kingdom",
+      "resolved_name": "London",
+      "region": "England",
+      "country": "United Kingdom",
+      "latitude": 51.50853,
+      "longitude": -0.12574,
+      "timezone": "Europe/London",
+      "forecast_date": "2026-12-31",
+      "condition": "Partly cloudy",
+      "weather_code": 2,
+      "temperature_c": 6.6,
+      "apparent_temperature_c": 2.2,
+      "temp_max_c": 6.9,
+      "temp_min_c": 3.8,
+      "humidity_pct": 74,
+      "wind_speed_kmh": 18.4,
+      "precipitation_probability_pct": 37,
+      "is_day": false,
+      "sunrise": "2026-12-31T08:06",
+      "sunset": "2026-12-31T16:00",
+      "source": "Open-Meteo",
+      "source_url": "https://open-meteo.com/"
+    }
+  ]
+}
